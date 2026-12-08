@@ -1,0 +1,6005 @@
+{
+  "id": "0df41b92e3b2bbfbc046bd608a09738c649092273762fbfc00b00707118442a3",
+  "title": "Numb",
+  "artist": "Linkin Park",
+  "createdAt": "2026-10-30T10:17:10.968Z",
+  "draft": {
+    "schemaVersion": 1,
+    "target": "gp50",
+    "catalogRevision": "gp50-published-map-3",
+    "songId": "numb",
+    "shortName": "Numb Rhy",
+    "variant": "rhythm",
+    "output": "pa",
+    "volume": 45,
+    "bpm": 120,
+    "order": [
+      0,
+      1,
+      2,
+      9,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "footswitches": {
+      "fs1": [
+        2
+      ],
+      "fs2": [
+        7
+      ]
+    },
+    "blocks": [
+      {
+        "block": "NR",
+        "modelKey": "gate",
+        "enabled": true,
+        "params": [
+          28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "PRE",
+        "modelKey": "pre-off",
+        "enabled": false,
+        "params": [
+          20,
+          50,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "DST",
+        "modelKey": "green-drive",
+        "enabled": false,
+        "params": [
+          40,
+          70,
+          50,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "AMP",
+        "modelKey": "amp-mess-dualm",
+        "enabled": true,
+        "params": [
+          80,
+          60,
+          48,
+          60,
+          45,
+          65,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "CAB",
+        "modelKey": "cab-mess-4x12",
+        "enabled": true,
+        "params": [
+          48,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "EQ",
+        "modelKey": "eq",
+        "enabled": true,
+        "params": [
+          2,
+          -2,
+          -1,
+          0,
+          2,
+          48,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "MOD",
+        "modelKey": "chorus",
+        "enabled": false,
+        "params": [
+          50,
+          0.5,
+          50,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "DLY",
+        "modelKey": "delay",
+        "enabled": false,
+        "params": [
+          20,
+          500,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "RVB",
+        "modelKey": "rvb-room",
+        "enabled": true,
+        "params": [
+          2,
+          0,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "block": "NS",
+        "modelKey": "ns-off",
+        "enabled": false,
+        "params": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "bytes": [
+    71,
+    80,
+    45,
+    53,
+    48,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    44,
+    255,
+    255,
+    255,
+    255,
+    78,
+    117,
+    109,
+    98,
+    32,
+    82,
+    104,
+    121,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    255,
+    0,
+    16,
+    0,
+    1,
+    0,
+    4,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    4,
+    0,
+    71,
+    80,
+    53,
+    48,
+    0,
+    0,
+    16,
+    0,
+    1,
+    16,
+    4,
+    0,
+    10,
+    0,
+    0,
+    0,
+    2,
+    16,
+    4,
+    0,
+    8,
+    0,
+    0,
+    0,
+    1,
+    0,
+    59,
+    0,
+    1,
+    32,
+    1,
+    0,
+    45,
+    2,
+    32,
+    4,
+    0,
+    120,
+    0,
+    0,
+    0,
+    3,
+    32,
+    1,
+    0,
+    0,
+    4,
+    32,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    32,
+    4,
+    0,
+    100,
+    0,
+    0,
+    0,
+    6,
+    32,
+    1,
+    0,
+    0,
+    7,
+    32,
+    1,
+    0,
+    0,
+    8,
+    32,
+    1,
+    0,
+    100,
+    9,
+    32,
+    1,
+    0,
+    0,
+    10,
+    32,
+    1,
+    0,
+    0,
+    2,
+    0,
+    134,
+    1,
+    1,
+    48,
+    4,
+    0,
+    57,
+    1,
+    0,
+    0,
+    2,
+    48,
+    10,
+    0,
+    0,
+    1,
+    2,
+    9,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    3,
+    48,
+    40,
+    0,
+    27,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    105,
+    0,
+    0,
+    7,
+    36,
+    0,
+    0,
+    10,
+    53,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    11,
+    0,
+    0,
+    0,
+    12,
+    0,
+    0,
+    0,
+    15,
+    4,
+    48,
+    64,
+    1,
+    0,
+    0,
+    224,
+    65,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    160,
+    65,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32,
+    66,
+    0,
+    0,
+    140,
+    66,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    160,
+    66,
+    0,
+    0,
+    112,
+    66,
+    0,
+    0,
+    64,
+    66,
+    0,
+    0,
+    112,
+    66,
+    0,
+    0,
+    52,
+    66,
+    0,
+    0,
+    130,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    64,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    64,
+    0,
+    0,
+    0,
+    192,
+    0,
+    0,
+    128,
+    191,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    64,
+    0,
+    0,
+    64,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    0,
+    63,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    160,
+    65,
+    0,
+    0,
+    250,
+    67,
+    0,
+    0,
+    240,
+    65,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    64,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    200,
+    65,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    72,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    10,
+    0,
+    4,
+    0,
+    0,
+    0,
+    128,
+    0,
+    0,
+    0,
+    5,
+    5
+  ],
+  "hash": "2bbc27dcf720713379656c33430f3acc08315ee610349d42d86964e66de56a8e",
+  "catalog": {
+    "revision": "gp50-published-map-3",
+    "target": "gp50",
+    "source": "Published GP-50 Suite map 79f6bb3433340c98b1c3f2cac414a51ff8787119; software encoding checked, hardware NOT tested",
+    "models": [
+      {
+        "key": "gate",
+        "block": "NR",
+        "fxid": 27,
+        "title": "Gate",
+        "params": [
+          {
+            "label": "Schwelle",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-off",
+        "block": "PRE",
+        "fxid": 0,
+        "title": "COMP",
+        "params": [
+          {
+            "label": "Sustain",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "green-drive",
+        "block": "DST",
+        "fxid": 50331648,
+        "title": "Green OD",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 40
+          },
+          {
+            "label": "Tone",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 70
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "black-tail",
+        "block": "DST",
+        "fxid": 50331691,
+        "title": "Darktale",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Filter",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "tweed",
+        "block": "AMP",
+        "fxid": 117440513,
+        "title": "Tweedy",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Tone",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "twin",
+        "block": "AMP",
+        "fxid": 117440516,
+        "title": "Dark Twin",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 35
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 40
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 60
+          },
+          {
+            "label": "Bright",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 1
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "small-cab",
+        "block": "CAB",
+        "fxid": 167772161,
+        "title": "TWD CP 1x8",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "double-cab",
+        "block": "CAB",
+        "fxid": 167772178,
+        "title": "Dark Twin 2x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "eq",
+        "block": "EQ",
+        "fxid": 16777269,
+        "title": "Guitar EQ 1",
+        "params": [
+          {
+            "label": "125Hz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "400Hz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "800Hz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "1.6kHz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "4kHz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "chorus",
+        "block": "MOD",
+        "fxid": 67108864,
+        "title": "A-Chorus",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Tone",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "delay",
+        "block": "DLY",
+        "fxid": 184549376,
+        "title": "Pure",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "Zeit · ms",
+            "min": 20,
+            "max": 1000,
+            "step": 1,
+            "default": 500
+          },
+          {
+            "label": "Feedback",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "studio",
+        "block": "RVB",
+        "fxid": 201326603,
+        "title": "Air",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Decay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Damp",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "hall",
+        "block": "RVB",
+        "fxid": 201326593,
+        "title": "Hall",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Reserviert",
+            "min": 50,
+            "max": 50,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Decay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 50,
+            "max": 50,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "ns-off",
+        "block": "NS",
+        "fxid": 251658240,
+        "title": "SnapTone · aus",
+        "params": [
+          {
+            "label": "Reserviert",
+            "min": 50,
+            "max": 50,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 50,
+            "max": 50,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 50,
+            "max": 50,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 50,
+            "max": 50,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 50,
+            "max": 50,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": false
+      },
+      {
+        "key": "pre-comp4",
+        "block": "PRE",
+        "fxid": 1,
+        "title": "COMP4",
+        "params": [
+          {
+            "label": "Sustain",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "Attack",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 60
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Clip",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 10
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-micro-boost",
+        "block": "PRE",
+        "fxid": 20,
+        "title": "Micro Boost",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-boost",
+        "block": "PRE",
+        "fxid": 26,
+        "title": "Boost",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "+3dB",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 1
+          },
+          {
+            "label": "Bright",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 1
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-toucher",
+        "block": "PRE",
+        "fxid": 16777231,
+        "title": "Toucher",
+        "params": [
+          {
+            "label": "Sense",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Q",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 40
+          },
+          {
+            "label": "Mode",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-crier",
+        "block": "PRE",
+        "fxid": 16777237,
+        "title": "Crier",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Low",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 25
+          },
+          {
+            "label": "Q",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 70
+          },
+          {
+            "label": "High",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 60
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-octa",
+        "block": "PRE",
+        "fxid": 16777249,
+        "title": "OCTA",
+        "params": [
+          {
+            "label": "Low",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "High",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Dry",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-pitch",
+        "block": "PRE",
+        "fxid": 16777251,
+        "title": "Pitch",
+        "params": [
+          {
+            "label": "High",
+            "min": 0,
+            "max": 24,
+            "step": 1,
+            "default": 12
+          },
+          {
+            "label": "Low",
+            "min": -24,
+            "max": 0,
+            "step": 1,
+            "default": -12
+          },
+          {
+            "label": "Dry",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "H-VOL",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "L-VOL",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-detune",
+        "block": "PRE",
+        "fxid": 16777257,
+        "title": "Detune",
+        "params": [
+          {
+            "label": "Detune",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": -25
+          },
+          {
+            "label": "Wet",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Dry",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "eq-mess-eq",
+        "block": "EQ",
+        "fxid": 16777276,
+        "title": "Mess EQ",
+        "params": [
+          {
+            "label": "80Hz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "240Hz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "750Hz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "2.2kHz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "6.6kHz",
+            "min": -50,
+            "max": 50,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dst-super-od",
+        "block": "DST",
+        "fxid": 50331654,
+        "title": "Super OD",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Tone",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dst-sora-fuzz",
+        "block": "DST",
+        "fxid": 50331682,
+        "title": "Sora Fuzz",
+        "params": [
+          {
+            "label": "Fuzz",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dst-red-haze",
+        "block": "DST",
+        "fxid": 50331684,
+        "title": "Red Haze",
+        "params": [
+          {
+            "label": "Fuzz",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dst-sm-dist",
+        "block": "DST",
+        "fxid": 50331690,
+        "title": "SM Dist",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Tone",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-b-chorus",
+        "block": "MOD",
+        "fxid": 67108872,
+        "title": "B-Chorus",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-jet",
+        "block": "MOD",
+        "fxid": 67108881,
+        "title": "Jet",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "P.Delay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Feedback",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-n-jet",
+        "block": "MOD",
+        "fxid": 67108883,
+        "title": "N-Jet",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "P.Delay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Feedback",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-v-roto",
+        "block": "MOD",
+        "fxid": 67108885,
+        "title": "V-Roto",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-vibrato",
+        "block": "MOD",
+        "fxid": 67108887,
+        "title": "Vibrato",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-o-phase",
+        "block": "MOD",
+        "fxid": 67108889,
+        "title": "O-Phase",
+        "params": [
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-m-vibe",
+        "block": "MOD",
+        "fxid": 67108895,
+        "title": "M-Vibe",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-o-trem",
+        "block": "MOD",
+        "fxid": 67108897,
+        "title": "O-Trem",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-sine-trem",
+        "block": "MOD",
+        "fxid": 67108902,
+        "title": "Sine Trem",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "mod-bias-trem",
+        "block": "MOD",
+        "fxid": 67108904,
+        "title": "Bias Trem",
+        "params": [
+          {
+            "label": "Tiefe",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Rate",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "default": 0.5
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Bias",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "pre-c-wah",
+        "block": "PRE",
+        "fxid": 83886088,
+        "title": "C-Wah",
+        "params": [
+          {
+            "label": "Range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Q",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Position",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-bellman-59n",
+        "block": "AMP",
+        "fxid": 117440515,
+        "title": "Bellman 59N",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-foxy-30n",
+        "block": "AMP",
+        "fxid": 117440529,
+        "title": "Foxy 30N",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Tone Cut",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bright",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-j-120-cl",
+        "block": "AMP",
+        "fxid": 117440532,
+        "title": "J-120 CL",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bright",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-match-cl",
+        "block": "AMP",
+        "fxid": 117440533,
+        "title": "Match CL",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 25
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 65
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 45
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 65
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-l-star-cl",
+        "block": "AMP",
+        "fxid": 117440537,
+        "title": "L-Star CL",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 25
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 65
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 45
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 65
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-foxy-30tb",
+        "block": "AMP",
+        "fxid": 117440551,
+        "title": "Foxy 30TB",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Tone Cut",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Char",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-uk-45",
+        "block": "AMP",
+        "fxid": 117440554,
+        "title": "UK 45",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 25
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 65
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 45
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 65
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-uk-50jp",
+        "block": "AMP",
+        "fxid": 117440559,
+        "title": "UK 50JP",
+        "params": [
+          {
+            "label": "Gain 1",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 40
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Gain 2",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-uk-800",
+        "block": "AMP",
+        "fxid": 117440565,
+        "title": "UK 800",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-solo100-od",
+        "block": "AMP",
+        "fxid": 117440583,
+        "title": "Solo100 OD",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-juice-r100",
+        "block": "AMP",
+        "fxid": 117440595,
+        "title": "Juice R100",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-solo100-ld",
+        "block": "AMP",
+        "fxid": 117440601,
+        "title": "Solo100 LD",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-ev-51",
+        "block": "AMP",
+        "fxid": 117440602,
+        "title": "EV 51",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-dizz-vh",
+        "block": "AMP",
+        "fxid": 117440613,
+        "title": "Dizz VH",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-mess-dualv",
+        "block": "AMP",
+        "fxid": 117440616,
+        "title": "Mess DualV",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-mess-dualm",
+        "block": "AMP",
+        "fxid": 117440617,
+        "title": "Mess DualM",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-dizz-vh-plus",
+        "block": "AMP",
+        "fxid": 117440618,
+        "title": "Dizz VH+",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "amp-bog-redv",
+        "block": "AMP",
+        "fxid": 117440621,
+        "title": "Bog RedV",
+        "params": [
+          {
+            "label": "Gain",
+            "min": 0,
+            "max": 85,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Presence",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Bass",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Mitten",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Höhen",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-dark-vit-1x12",
+        "block": "CAB",
+        "fxid": 167772164,
+        "title": "Dark VIT 1x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-foxy-1x12",
+        "block": "CAB",
+        "fxid": 167772168,
+        "title": "Foxy 1x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-l-star-1x12",
+        "block": "CAB",
+        "fxid": 167772169,
+        "title": "L-Star 1x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-foxy-2x12",
+        "block": "CAB",
+        "fxid": 167772175,
+        "title": "Foxy 2x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-j-120-2x12",
+        "block": "CAB",
+        "fxid": 167772177,
+        "title": "J-120 2x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-uk-grn-2x12",
+        "block": "CAB",
+        "fxid": 167772179,
+        "title": "UK GRN 2x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-dark-cs-2x12",
+        "block": "CAB",
+        "fxid": 167772187,
+        "title": "Dark CS 2x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-ev-4x12",
+        "block": "CAB",
+        "fxid": 167772192,
+        "title": "EV 4x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-uk-grn-4x12",
+        "block": "CAB",
+        "fxid": 167772194,
+        "title": "UK GRN 4x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-mess-4x12",
+        "block": "CAB",
+        "fxid": 167772196,
+        "title": "Mess 4x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-bog-4x12",
+        "block": "CAB",
+        "fxid": 167772197,
+        "title": "Bog 4x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-solo-4x12",
+        "block": "CAB",
+        "fxid": 167772200,
+        "title": "Solo 4x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-juice-4x12",
+        "block": "CAB",
+        "fxid": 167772201,
+        "title": "Juice 4x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "cab-dizz-4x12",
+        "block": "CAB",
+        "fxid": 167772206,
+        "title": "Dizz 4x12",
+        "params": [
+          {
+            "label": "Level",
+            "min": 0,
+            "max": 65,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dly-analog",
+        "block": "DLY",
+        "fxid": 184549377,
+        "title": "Analog",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "Zeit · ms",
+            "min": 20,
+            "max": 1000,
+            "step": 1,
+            "default": 500
+          },
+          {
+            "label": "Feedback",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dly-tape",
+        "block": "DLY",
+        "fxid": 184549378,
+        "title": "Tape",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "Zeit · ms",
+            "min": 20,
+            "max": 1000,
+            "step": 1,
+            "default": 500
+          },
+          {
+            "label": "Feedback",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dly-ping-pong",
+        "block": "DLY",
+        "fxid": 184549380,
+        "title": "Ping Pong",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "Zeit · ms",
+            "min": 20,
+            "max": 500,
+            "step": 1,
+            "default": 500
+          },
+          {
+            "label": "Feedback",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Sync",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "dly-slapback",
+        "block": "DLY",
+        "fxid": 184549381,
+        "title": "Slapback",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 20
+          },
+          {
+            "label": "Zeit · ms",
+            "min": 20,
+            "max": 300,
+            "step": 1,
+            "default": 150
+          },
+          {
+            "label": "Feedback",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "rvb-room",
+        "block": "RVB",
+        "fxid": 201326592,
+        "title": "Room",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Decay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "rvb-church",
+        "block": "RVB",
+        "fxid": 201326594,
+        "title": "Church",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Decay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "rvb-spring",
+        "block": "RVB",
+        "fxid": 201326596,
+        "title": "Spring",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Decay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "rvb-deepsea",
+        "block": "RVB",
+        "fxid": 201326599,
+        "title": "Deepsea",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Decay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      },
+      {
+        "key": "rvb-plate",
+        "block": "RVB",
+        "fxid": 201326607,
+        "title": "Plate",
+        "params": [
+          {
+            "label": "Mix",
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "default": 30
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Decay",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Damp",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Trail",
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default": 0
+          },
+          {
+            "label": "Reserviert",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default": 0
+          }
+        ],
+        "canEnable": true
+      }
+    ]
+  },
+  "provenance": {
+    "kind": "curated",
+    "sourceUrls": [],
+    "uncertainty": "Frozen V3 compatibility fixture, untested hardware",
+    "engine": {
+      "version": "tone-engine-3.0.0",
+      "analysisVersion": "tone-intent-3",
+      "inventoryVersion": "gp50-v110-published-3",
+      "draftSignature": "{\"schemaVersion\":1,\"target\":\"gp50\",\"catalogRevision\":\"gp50-published-map-3\",\"songId\":\"numb\",\"shortName\":\"Numb Rhy\",\"variant\":\"rhythm\",\"output\":\"pa\",\"volume\":45,\"bpm\":120,\"order\":[0,1,2,9,3,4,5,6,7,8],\"footswitches\":{\"fs1\":[2],\"fs2\":[7]},\"blocks\":[{\"block\":\"NR\",\"modelKey\":\"gate\",\"enabled\":true,\"params\":[28,0,0,0,0,0,0,0]},{\"block\":\"PRE\",\"modelKey\":\"pre-off\",\"enabled\":false,\"params\":[20,50,0,0,0,0,0,0]},{\"block\":\"DST\",\"modelKey\":\"green-drive\",\"enabled\":false,\"params\":[40,70,50,0,0,0,0,0]},{\"block\":\"AMP\",\"modelKey\":\"amp-mess-dualm\",\"enabled\":true,\"params\":[80,60,48,60,45,65,0,0]},{\"block\":\"CAB\",\"modelKey\":\"cab-mess-4x12\",\"enabled\":true,\"params\":[48,0,0,0,0,0,0,0]},{\"block\":\"EQ\",\"modelKey\":\"eq\",\"enabled\":true,\"params\":[2,-2,-1,0,2,48,0,0]},{\"block\":\"MOD\",\"modelKey\":\"chorus\",\"enabled\":false,\"params\":[50,0.5,50,0,0,0,0,0]},{\"block\":\"DLY\",\"modelKey\":\"delay\",\"enabled\":false,\"params\":[20,500,30,0,0,0,0,0]},{\"block\":\"RVB\",\"modelKey\":\"rvb-room\",\"enabled\":true,\"params\":[2,0,25,0,0,0,0,0]},{\"block\":\"NS\",\"modelKey\":\"ns-off\",\"enabled\":false,\"params\":[50,50,50,50,50,0,0,0]}]}",
+      "intent": {
+        "version": 1,
+        "song": "Numb",
+        "artist": "Linkin Park",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "2000s",
+        "originalGear": [
+          "Mesa/Boogie Dual Rectifier (studio recording amp for 'Numb')",
+          "PRS Custom 24 (likely 2001-2002 model, used by Brad Delson in studio for 'Numb')",
+          "Studio recording, 2002-2003 era. Brad Delson is known to have used a PRS Custom 24 with humbuckers and a Mesa/Boogie Dual Rectifier for the 'Meteora' album sessions, which includes 'Numb'. No evidence of live/touring gear or alternate guitars/amps for the riff section. No evidence of additional preamp or boost pedals in the main riff section."
+        ],
+        "pickup": "Bridge pickup (PRS HFS Treble humbucker)",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 8,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 4.5,
+            "treble": 6.5,
+            "presence": 6
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 2,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/numb--linkin-park--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://tabs.ultimate-guitar.com/tab/linkin-park/numb-tabs-92744",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.premierguitar.com/pro-advice/tone-tips/dialing-in-guitar-tone",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "matches": [
+        {
+          "block": "AMP",
+          "desired": "Mess DualM",
+          "selected": "amp-mess-dualm",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "unsupported": [],
+      "rationale": [
+        "Ziel mesa / distortion → Mess DualM; Gain aus Klangziel und Headroom abgeleitet.",
+        "Verzerrung im Zielamp; kein pauschales zusätzliches Distortion-Pedal.",
+        "Kein belegtes Delay; DLY aus.",
+        "Part: riff."
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "research": "dataset"
+    }
+  }
+}

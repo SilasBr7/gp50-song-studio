@@ -1,0 +1,3 @@
+
+> gp50-song-studio@0.2.1 typecheck
+> tsc --noEmit

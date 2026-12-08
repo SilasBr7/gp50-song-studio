@@ -1,0 +1,68 @@
+name: Song Studio software checks
+on:
+  pull_request:
+  push:
+    branches: ['feat/song-preset-web-mvp', 'main']
+concurrency:
+  group: song-studio-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  software:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gp50-song-studio
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '24.12.0'
+          cache: npm
+          cache-dependency-path: gp50-song-studio/package-lock.json
+      - run: npm ci
+      - name: Audit dependencies
+        run: npm audit
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:browser
+      - name: Verify exact production main SHA and fresh production browsers
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.GP50_PRODUCTION_GATE == 'true'
+        env:
+          GP50_PRODUCTION_URL: ${{ vars.GP50_PRODUCTION_URL }}
+        run: node scripts/production-gate.mjs
+      - name: Preserve engine acceptance and browser evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: preset-engine-v4-evidence
+          path: |
+            gp50-song-studio/evidence/preset-engine-v3-*.json
+            gp50-song-studio/evidence/preset-engine-v4-*.json
+            gp50-song-studio/evidence/browser-v3/
+            gp50-song-studio/evidence/browser-cloud/
+            gp50-song-studio/evidence/browser-ble/
+            gp50-song-studio/evidence/browser-collection/
+            gp50-song-studio/evidence/v3-production-verification.json
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Scan reachable history and tracked snapshot for secrets
+        run: |
+          curl --fail --silent --show-error --location --retry 3 -o "$RUNNER_TEMP/gitleaks.tar.gz" https://github.com/gitleaks/gitleaks/releases/download/v8.28.0/gitleaks_8.28.0_linux_x64.tar.gz
+          echo 'a65b5253807a68ac0cafa4414031fd740aeb55f54fb7e55f386acb52e6a840eb  '"$RUNNER_TEMP/gitleaks.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/gitleaks.tar.gz" -C "$RUNNER_TEMP" gitleaks
+          "$RUNNER_TEMP/gitleaks" git . --log-opts="--all" --config "$GITHUB_WORKSPACE/.gitleaks.toml" --redact --no-banner
+          mkdir "$RUNNER_TEMP/tracked"
+          git archive HEAD | tar -xf - -C "$RUNNER_TEMP/tracked"
+          "$RUNNER_TEMP/gitleaks" dir "$RUNNER_TEMP/tracked" --config "$GITHUB_WORKSPACE/.gitleaks.toml" --redact --no-banner

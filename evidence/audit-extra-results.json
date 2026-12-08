@@ -1,0 +1,211 @@
+{
+  "fixtures": [
+    {
+      "name": "gp50-blank.prst",
+      "bytes": 552,
+      "validation": {
+        "ok": true,
+        "name": "GP-50",
+        "device": "gp50"
+      }
+    },
+    {
+      "name": "gp50-US-Lead.prst",
+      "bytes": 552,
+      "validation": {
+        "ok": true,
+        "name": "US Lead",
+        "device": "gp50"
+      }
+    },
+    {
+      "name": "gp50-76-VoxUltNAM.prst",
+      "bytes": 552,
+      "validation": {
+        "ok": true,
+        "name": "VoxUltNAM",
+        "device": "gp50"
+      }
+    }
+  ],
+  "rejections": {
+    "empty": {
+      "ok": false,
+      "reason": "Not a GP-5, GP-50, GP-200 or GP-150 preset."
+    },
+    "zero552": {
+      "ok": false,
+      "reason": "Not a GP-5, GP-50, GP-200 or GP-150 preset."
+    },
+    "truncated": {
+      "ok": false,
+      "reason": "Not a GP-5, GP-50, GP-200 or GP-150 preset."
+    },
+    "appended": {
+      "ok": false,
+      "reason": "Not a GP-5, GP-50, GP-200 or GP-150 preset."
+    },
+    "crc": {
+      "ok": false,
+      "reason": "The file is damaged (its checksum doesn't match)."
+    },
+    "chain": {
+      "ok": false,
+      "reason": "The file is damaged (its chain order is invalid)."
+    },
+    "tlv": {
+      "ok": false,
+      "reason": "Not a GP-5, GP-50, GP-200 or GP-150 preset."
+    }
+  },
+  "semanticParams": [
+    {
+      "value": "NaN",
+      "result": {
+        "ok": true,
+        "name": "Audit",
+        "device": "gp50"
+      },
+      "parsedValue": "NaN"
+    },
+    {
+      "value": "Infinity",
+      "result": {
+        "ok": true,
+        "name": "Audit",
+        "device": "gp50"
+      },
+      "parsedValue": "Infinity"
+    },
+    {
+      "value": "1000000",
+      "result": {
+        "ok": true,
+        "name": "Audit",
+        "device": "gp50"
+      },
+      "parsedValue": "1000000"
+    }
+  ],
+  "semanticOther": {
+    "unknown": {
+      "ok": true,
+      "name": "Audit",
+      "device": "gp50"
+    },
+    "invalidFootswitches": {
+      "ok": true,
+      "name": "Audit",
+      "device": "gp50"
+    }
+  },
+  "headerMutations": [
+    {
+      "offset": 0,
+      "result": {
+        "ok": false,
+        "reason": "Not a GP-5, GP-50, GP-200 or GP-150 preset."
+      }
+    },
+    {
+      "offset": 5,
+      "result": {
+        "ok": false,
+        "reason": "Not a GP-5, GP-50, GP-200 or GP-150 preset."
+      }
+    },
+    {
+      "offset": 19,
+      "result": {
+        "ok": true,
+        "name": "Audit",
+        "device": "gp50"
+      }
+    }
+  ],
+  "mockRoundtrip": {
+    "write": {
+      "frames": 29,
+      "acked": 29,
+      "attempts": 1,
+      "verified": true
+    },
+    "bytes": 552,
+    "validation": {
+      "ok": true,
+      "name": "AuditSong",
+      "device": "gp50"
+    },
+    "violations": []
+  },
+  "offlineToneMatch": {
+    "duration": 4,
+    "gain": {
+      "gainClass": "clean",
+      "score": 0,
+      "confidence": 0.95,
+      "flatness": 2.523624522028068e-10,
+      "hfRatioDb": -120.44412886391771,
+      "crestDb": 6.868004493826776
+    },
+    "summary": "Clean: Baseman Norm into B-man 2x10, no time effects.",
+    "confidence": 0.5800000000000001,
+    "blocks": [
+      {
+        "code": "NR",
+        "enabled": false,
+        "title": null
+      },
+      {
+        "code": "PRE",
+        "enabled": false,
+        "title": null
+      },
+      {
+        "code": "DST",
+        "enabled": false,
+        "title": null
+      },
+      {
+        "code": "AMP",
+        "enabled": true,
+        "title": "Baseman Norm"
+      },
+      {
+        "code": "CAB",
+        "enabled": true,
+        "title": "B-man 2x10"
+      },
+      {
+        "code": "EQ",
+        "enabled": true,
+        "title": "Guitar EQ 1"
+      },
+      {
+        "code": "MOD",
+        "enabled": false,
+        "title": null
+      },
+      {
+        "code": "DLY",
+        "enabled": false,
+        "title": null
+      },
+      {
+        "code": "RVB",
+        "enabled": false,
+        "title": null
+      },
+      {
+        "code": "NS",
+        "enabled": false,
+        "title": null
+      }
+    ]
+  },
+  "silentAnalysis": {
+    "activeShare": 0,
+    "confidence": 0.0628810774685618,
+    "summary": "Clean: Jazz Clean into Jazz 2x12, no time effects."
+  }
+}

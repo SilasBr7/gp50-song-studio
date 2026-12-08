@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 work/VLTN-Tone-Studio/app
+
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  20:20:17
+   Duration  2.68s (transform 421ms, setup 0ms, import 540ms, tests 1.24s, environment 760ms)
+

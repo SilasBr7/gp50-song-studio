@@ -1,0 +1,5041 @@
+{
+  "version": 1,
+  "kind": "offline-semantic-benchmark",
+  "rows": [
+    {
+      "song": "My Own Prison",
+      "artist": "Creed",
+      "role": "rhythm",
+      "family": "mesa",
+      "hypothesis": true,
+      "origin": "authored-test-hypothesis",
+      "intent": {
+        "version": 1,
+        "song": "My Own Prison",
+        "artist": "Creed",
+        "section": "rhythm variation",
+        "role": "rhythm",
+        "variantKind": "alternative",
+        "genre": "",
+        "era": "",
+        "originalGear": [],
+        "pickup": "",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 7,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 5,
+            "treble": 5,
+            "presence": 5
+          },
+          "compression": "medium",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "dry",
+            "mix": 0,
+            "decay": 25
+          }
+        },
+        "references": [],
+        "uncertainties": [
+          "Diese Rolle ist nicht durch einen passenden Datensatz-Part belegt; musikalische Alternative.",
+          "Keine Songreferenz vorhanden.",
+          "Explizite Testhypothese aus Entwicklungsauftrag; keine belegte Studio-Rekonstruktion und kein Datenbanktreffer."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Mess DualV",
+          "selected": "amp-mess-dualv",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-mess-dualv",
+          "params": [
+            70,
+            50,
+            48,
+            50,
+            50,
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-mess-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            48,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": false,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Keine überprüfbare Songquelle: musikalische Hypothese, keine Studio-Rekonstruktion.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Keine überprüfbare Songquelle: musikalische Hypothese, keine Studio-Rekonstruktion."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "My Own Prison",
+      "artist": "Creed",
+      "role": "lead",
+      "family": "fender",
+      "effect": "flanger",
+      "hypothesis": true,
+      "origin": "authored-test-hypothesis",
+      "intent": {
+        "version": 1,
+        "song": "My Own Prison",
+        "artist": "Creed",
+        "section": "lead variation",
+        "role": "lead",
+        "variantKind": "alternative",
+        "genre": "",
+        "era": "",
+        "originalGear": [],
+        "pickup": "",
+        "guitarTone": {
+          "gainCharacter": "crunch",
+          "gain": 3.2,
+          "ampFamily": "fender",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 6,
+            "treble": 5,
+            "presence": 5
+          },
+          "compression": "medium",
+          "sustain": "high",
+          "dynamics": "compressed",
+          "effects": [
+            "flanger"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "dry",
+            "mix": 0,
+            "decay": 25
+          }
+        },
+        "references": [],
+        "uncertainties": [
+          "Diese Rolle ist nicht durch einen passenden Datensatz-Part belegt; musikalische Alternative.",
+          "Keine Songreferenz vorhanden.",
+          "Explizite Testhypothese aus Entwicklungsauftrag; keine belegte Studio-Rekonstruktion und kein Datenbanktreffer."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Tweedy",
+          "selected": "tweed",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "MOD",
+          "desired": "Jet",
+          "selected": "mod-jet",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "tweed",
+          "params": [
+            32,
+            50,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "MOD",
+          "key": "mod-jet",
+          "params": [
+            35,
+            0.30000001192092896,
+            50,
+            50,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": false,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Keine überprüfbare Songquelle: musikalische Hypothese, keine Studio-Rekonstruktion.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Keine überprüfbare Songquelle: musikalische Hypothese, keine Studio-Rekonstruktion."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Numb",
+      "artist": "Linkin Park",
+      "role": "rhythm",
+      "family": "mesa",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Numb",
+        "artist": "Linkin Park",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "2000s",
+        "originalGear": [
+          "Mesa/Boogie Dual Rectifier (studio recording amp for 'Numb')",
+          "PRS Custom 24 (likely 2001-2002 model, used by Brad Delson in studio for 'Numb')",
+          "Studio recording, 2002-2003 era. Brad Delson is known to have used a PRS Custom 24 with humbuckers and a Mesa/Boogie Dual Rectifier for the 'Meteora' album sessions, which includes 'Numb'. No evidence of live/touring gear or alternate guitars/amps for the riff section. No evidence of additional preamp or boost pedals in the main riff section."
+        ],
+        "pickup": "Bridge pickup (PRS HFS Treble humbucker)",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 8,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 4.5,
+            "treble": 6.5,
+            "presence": 6
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 2,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/numb--linkin-park--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://tabs.ultimate-guitar.com/tab/linkin-park/numb-tabs-92744",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.premierguitar.com/pro-advice/tone-tips/dialing-in-guitar-tone",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Mess DualM",
+          "selected": "amp-mess-dualm",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-mess-dualm",
+          "params": [
+            80,
+            60,
+            48,
+            60,
+            45,
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-mess-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            -2,
+            -1,
+            0,
+            2,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            2,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Mayonaise",
+      "artist": "The Smashing Pumpkins",
+      "role": "rhythm",
+      "family": "marshall",
+      "effect": "fuzz",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Mayonaise",
+        "artist": "The Smashing Pumpkins",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Marshall JCM800 (studio recording, Siamese Dream era)",
+          "Fender Stratocaster (likely 1970s, as used by James Iha on Siamese Dream)",
+          "Studio recording, 1993. Most rhythm/riff guitars on 'Mayonaise' were played by James Iha using a Stratocaster with single-coil pickups into a Marshall JCM800, with the Electro-Harmonix Op-Amp Big Muff providing the main fuzz/distortion. Billy Corgan overdubbed additional layers, but the main riff tone is attributed to Iha. No evidence of live/touring gear or other amps for this specific recording."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "fuzz",
+          "gain": 7.5,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 7,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [
+            "fuzz"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 4,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/mayonaise--the-smashing-pumpkins--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.musicradar.com/how-to/smashing-pumpkins-guitar-lesson-mayonaise-siamese-dream",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/gear/best-fuzz-pedals",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarlessons/comments/1egkdw5/question_my_main_goal_is_to_play_mayonnaise_by/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.premierguitar.com/features/artist-features/the-billy-corgan-interview",
+            "origin": "research",
+            "context": "recording"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation.",
+          "Corgan bestätigt Op-Amp Big Muff für Siamese Dream; genaue Mayonaise-Spur-/Spielerzuordnung und Reglerwerte im Datensatz nicht unabhängig bestätigt. Fuzz Face ist kein Op-Amp Big Muff."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 800",
+          "selected": "amp-uk-800",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "UK GRN 4x12",
+          "selected": "cab-uk-grn-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DST",
+          "desired": "Sora Fuzz",
+          "selected": "dst-sora-fuzz",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "DST",
+          "key": "dst-sora-fuzz",
+          "params": [
+            75,
+            42,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-uk-800",
+          "params": [
+            36,
+            60,
+            48,
+            60,
+            70,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-uk-grn-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            -2,
+            3,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            4,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Big Muff wird durch Fuzz-Face-Familie angenähert: andere Fuzz-Topologie, kein identischer Muff-Sound. SnapTone mit belegtem Capture wäre genauer.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Big Muff wird durch Fuzz-Face-Familie angenähert: andere Fuzz-Topologie, kein identischer Muff-Sound. SnapTone mit belegtem Capture wäre genauer."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Mayonaise",
+      "artist": "The Smashing Pumpkins",
+      "role": "clean",
+      "family": "marshall",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Mayonaise",
+        "artist": "The Smashing Pumpkins",
+        "section": "clean variation",
+        "role": "clean",
+        "variantKind": "alternative",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Marshall JCM800 (studio recording, Siamese Dream era)",
+          "Fender Stratocaster (likely 1970s, as used by James Iha on Siamese Dream)",
+          "Studio recording, 1993. Most rhythm/riff guitars on 'Mayonaise' were played by James Iha using a Stratocaster with single-coil pickups into a Marshall JCM800, with the Electro-Harmonix Op-Amp Big Muff providing the main fuzz/distortion. Billy Corgan overdubbed additional layers, but the main riff tone is attributed to Iha. No evidence of live/touring gear or other amps for this specific recording."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3.8,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 7,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 8,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/mayonaise--the-smashing-pumpkins--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.musicradar.com/how-to/smashing-pumpkins-guitar-lesson-mayonaise-siamese-dream",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/gear/best-fuzz-pedals",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarlessons/comments/1egkdw5/question_my_main_goal_is_to_play_mayonnaise_by/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.premierguitar.com/features/artist-features/the-billy-corgan-interview",
+            "origin": "research",
+            "context": "recording"
+          }
+        ],
+        "uncertainties": [
+          "Diese Rolle ist nicht durch einen passenden Datensatz-Part belegt; musikalische Alternative.",
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation.",
+          "Corgan bestätigt Op-Amp Big Muff für Siamese Dream; genaue Mayonaise-Spur-/Spielerzuordnung und Reglerwerte im Datensatz nicht unabhängig bestätigt. Fuzz Face ist kein Op-Amp Big Muff."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 45",
+          "selected": "amp-uk-45",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "amp-uk-45",
+          "params": [
+            38,
+            60,
+            48,
+            60,
+            70,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            0,
+            3,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            8,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Master of Puppets",
+      "artist": "Metallica",
+      "role": "rhythm",
+      "family": "mesa",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Master of Puppets",
+        "artist": "Metallica",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "metal",
+        "era": "1980s",
+        "originalGear": [
+          "Mesa/Boogie Mark IIC+ (preamp) into Marshall JCM800 (power amp section), Mesa 4x12 cabinet",
+          "ESP MX220 (custom, aka 'Eet Fuk')",
+          "Studio recording, 1985-1986. Rhythm tracks for 'Master of Puppets' riff section. No pedals used for distortion; all gain from amp. Pickup model debated, but most sources agree on passive humbuckers for original recording. No evidence of effects pedals in the rhythm section."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 9,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 3,
+            "treble": 7.5,
+            "presence": 6.5
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 2,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/master-of-puppets--metallica--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/Guitar/comments/1lvpefl/what_ampsettings_could_i_use_for_a_good_master_of/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/Guitar/comments/2renq1/what_are_the_amp_settings_for_a_metallica_sound/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/Metallica/comments/rxv8st/anybody_know_how_to_get_the_guitar_tone_on_master/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/albums/metallica-master-of-puppets-remastered",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Mess DualM",
+          "selected": "amp-mess-dualm",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-mess-dualm",
+          "params": [
+            85,
+            65,
+            48,
+            60,
+            30,
+            75,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-mess-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            -2,
+            -3,
+            0,
+            4,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            2,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "AMP Gain: Ziel 90 auf dokumentierten Teilbereich 0–85 begrenzt.",
+          "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "AMP Gain: Ziel 90 auf dokumentierten Teilbereich 0–85 begrenzt.",
+        "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Master of Puppets",
+      "artist": "Metallica",
+      "role": "lead",
+      "family": "marshall",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Master of Puppets",
+        "artist": "Metallica",
+        "section": "solo",
+        "role": "lead",
+        "variantKind": "song-reference",
+        "genre": "thrash metal",
+        "era": "1980s",
+        "originalGear": [
+          "Marshall JCM800 / Mesa Boogie",
+          "",
+          "ESP into a Marshall JCM800 boosted for leads; a Cry Baby wah shapes the phrasing."
+        ],
+        "pickup": "bridge humbucker",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 8,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 6,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "high",
+          "sustain": "high",
+          "dynamics": "compressed",
+          "effects": [
+            "wah"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 4,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/master-of-puppets--metallica--solo--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence medium ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 800",
+          "selected": "amp-uk-800",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "UK GRN 4x12",
+          "selected": "cab-uk-grn-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "PRE",
+          "desired": "C-Wah",
+          "selected": "pre-c-wah",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "PRE",
+          "key": "pre-c-wah",
+          "params": [
+            50,
+            50,
+            48,
+            50,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-uk-800",
+          "params": [
+            80,
+            60,
+            48,
+            60,
+            60,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-uk-grn-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            -2,
+            2,
+            2,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            4,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Wah: feste Position/Auto-Filter ist keine aufgezeichnete Pedalbewegung; EXP im sicheren Exportprofil gesperrt.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Wah: feste Position/Auto-Filter ist keine aufgezeichnete Pedalbewegung; EXP im sicheren Exportprofil gesperrt."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Come As You Are",
+      "artist": "Nirvana",
+      "role": "rhythm",
+      "family": "fender",
+      "effect": "chorus",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Come As You Are",
+        "artist": "Nirvana",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Fender Bassman (silverface, late 1960s/early 1970s, used in Nevermind sessions)",
+          "1991-1992 Japanese Fender Kurt Cobain Jaguar (stock pickups, modded with DiMarzio DP103 PAF 36th Anniversary neck and DiMarzio DP100 Super Distortion bridge, but for 'Come As You Are' riff, likely used a Fender Mustang or Jaguar with stock single-coil neck pickup)",
+          "Studio recording, 1991, Nevermind album. Guitar tuned to D standard (DGCFAD). Main riff section. Effects chain confirmed by producer Butch Vig and multiple sources. No evidence of distortion pedal on riff; chorus pedal is always on for riff. Jaguar and Mustang both used in Nevermind sessions, but most sources and live footage suggest Mustang or Jaguar with neck pickup for this song's riff."
+        ],
+        "pickup": "Neck pickup",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3.8,
+          "ampFamily": "fender",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5.5,
+            "mid": 5.5,
+            "treble": 6.5,
+            "presence": 5
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [
+            "chorus"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 6,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/come-as-you-are--nirvana--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/kurt-cobain",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/lessons/how-to-play-come-as-you-are-on-guitar",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/the-definitive-kurt-cobain-gear-guide",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/Nirvana/comments/u001k2/how_do_i_play_come_as_you_are_like_the_album/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/Nirvana/comments/1ey2c7v/need_help_finding_the_best_settings_to_sound_like/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Bellman 59N",
+          "selected": "amp-bellman-59n",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "MOD",
+          "desired": "A-Chorus",
+          "selected": "chorus",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "amp-bellman-59n",
+          "params": [
+            38,
+            50,
+            48,
+            55,
+            55,
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            1,
+            0,
+            1,
+            0,
+            2,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "MOD",
+          "key": "chorus",
+          "params": [
+            50,
+            0.699999988079071,
+            55,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            6,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "role": "clean",
+      "family": "mesa",
+      "effect": "chorus",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Smells Like Teen Spirit",
+        "artist": "Nirvana",
+        "section": "riff",
+        "role": "clean",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Mesa/Boogie Studio Preamp → Crown Power Base 2 Power Amp → Marshall 4x12 Cabinets",
+          "1965 Fender Jaguar (left-handed, DiMarzio Super Distortion bridge, DiMarzio PAF neck)",
+          "Studio recording, 1991, Nevermind sessions at Sound City Studios. Clean tone for verse/intro. Guitar and amp confirmed for studio use on this song/section."
+        ],
+        "pickup": "Neck pickup (DiMarzio PAF)",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 0,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 4.5,
+            "mid": 6,
+            "treble": 7,
+            "presence": 5.5
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [
+            "chorus"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 4,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/smells-like-teen-spirit--nirvana--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://pt.ultimate-guitar.com/en/wiki/Nirvana_-_Smells_Like_Teen_Spirit",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/the-secrets-behind-kurt-cobains-guitar-tone-on-nirvanas-smells-like-teen-spirit",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarden/comments/1ibp4h0/kurt_cobains_gear_the_nevermind_rig_and_how_to/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "L-Star CL",
+          "selected": "amp-l-star-cl",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "MOD",
+          "desired": "A-Chorus",
+          "selected": "chorus",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "amp-l-star-cl",
+          "params": [
+            0,
+            55,
+            48,
+            45,
+            60,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-mess-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            -1,
+            -2,
+            2,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "MOD",
+          "key": "chorus",
+          "params": [
+            50,
+            0.699999988079071,
+            55,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            4,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "role": "rhythm",
+      "family": "mesa",
+      "effect": "distortion",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Smells Like Teen Spirit",
+        "artist": "Nirvana",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Mesa/Boogie Studio Preamp (Rhythm channel) into Crown Power Base 2 power amp, Marshall 1960B 4x12 cabinet with Celestion G12T-75 speakers",
+          "Early-'90s Japanese Fender Stratocaster (rosewood neck, Seymour Duncan JB bridge humbucker)",
+          "Studio recording, 1991, Nevermind album sessions at Sound City Studios. Settings and gear confirmed for studio, not live. Used Boss DS-1 for distortion, no amp gain channel. Pickup choice and pedal use confirmed for riff/chorus section."
+        ],
+        "pickup": "Bridge pickup (Seymour Duncan JB humbucker)",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 7,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 4.5,
+            "mid": 6.5,
+            "treble": 6.5,
+            "presence": 3
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [
+            "distortion"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "dry",
+            "mix": 0,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/smells-like-teen-spirit--nirvana--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/the-secrets-behind-kurt-cobains-guitar-tone-on-nirvanas-smells-like-teen-spirit",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://fr.ultimate-guitar.com/en/wiki/Nirvana_-_Smells_Like_Teen_Spirit",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/kurt-cobain",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Mess DualV",
+          "selected": "amp-mess-dualv",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DST",
+          "desired": "SM Dist",
+          "selected": "dst-sm-dist",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DST",
+          "key": "dst-sm-dist",
+          "params": [
+            63,
+            65,
+            46,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-mess-dualv",
+          "params": [
+            38,
+            30,
+            48,
+            45,
+            65,
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-mess-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            -1,
+            -2,
+            2,
+            0,
+            2,
+            48,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Where the Streets Have No Name",
+      "artist": "U2",
+      "role": "rhythm",
+      "family": "vox",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Where the Streets Have No Name",
+        "artist": "U2",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1980s",
+        "originalGear": [
+          "Vox AC30 (bright, chiming) — defined by a dotted-eighth dual delay",
+          "",
+          "The Edge’s signature: a 1970s Strat (bridge+middle) into a Vox AC30, with the tone DEFINED by delay — a short slapback (SDD-3000, ~80-200ms) feeding a long modulated delay (TC2290, ~350-450ms), set as a dotted-eighth against the tempo. Bright, chiming clean; the delay creates the cascading arpeggio."
+        ],
+        "pickup": "bridge+middle (bright Strat)",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 2.5,
+          "ampFamily": "vox",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 4.5,
+            "mid": 5.5,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": true,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "dotted-eighth",
+            "timeMs": 400,
+            "mix": 30,
+            "feedback": 38
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 12,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/where-the-streets-have-no-name--u2--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.amnesta.net/edge_delay/streets.html",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarchalk.com/where-the-streets-have-no-name-amp-settings/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/the-edge",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.79 ist keine eigene Verifikation.",
+          "Delayzeit aus einem genannten Bereich gemittelt; keine belegte exakte Studioeinstellung."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Foxy 30N",
+          "selected": "amp-foxy-30n",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Foxy 2x12",
+          "selected": "cab-foxy-2x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DLY",
+          "desired": "Pure",
+          "selected": "delay",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "amp-foxy-30n",
+          "params": [
+            25,
+            30,
+            48,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-foxy-2x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            -1,
+            0,
+            1,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DLY",
+          "key": "delay",
+          "params": [
+            30,
+            400,
+            38,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            12,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Referenz nennt zwei Delaystufen; GP-50 hat einen DLY-Block. Die rhythmische lange Stufe wird umgesetzt, zweite Stufe fehlt.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Referenz nennt zwei Delaystufen; GP-50 hat einen DLY-Block. Die rhythmische lange Stufe wird umgesetzt, zweite Stufe fehlt."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Comfortably Numb",
+      "artist": "Pink Floyd",
+      "role": "lead",
+      "family": "boutique",
+      "effect": "fuzz",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Comfortably Numb",
+        "artist": "Pink Floyd",
+        "section": "solo",
+        "role": "lead",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1970s",
+        "originalGear": [
+          "Hiwatt DR103 100-watt head (studio, parallel with Yamaha RA-200 rotating speaker cabinet)",
+          "1969 Fender Stratocaster (alder body, late-'70s Charvel birdseye maple neck)",
+          "Studio recording, 1979. Used bridge pickup only for second solo (main solo section). Parallel amp setup with Hiwatt and Yamaha RA-200 rotary speaker. No evidence of Mesa/Boogie or other amps on the original studio recording."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "fuzz",
+          "gain": 5,
+          "ampFamily": "boutique",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 6.5,
+            "mid": 7.5,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "medium",
+          "sustain": "high",
+          "dynamics": "compressed",
+          "effects": [
+            "fuzz",
+            "flanger",
+            "rotary"
+          ],
+          "delay": {
+            "enabled": true,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 19,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 5,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/comfortably-numb--pink-floyd--solo--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/the-secrets-behind-david-gilmours-tone-on-pink-floyds-comfortably-numb",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.ultimate-guitar.com/forum/showthread.php?t=648089",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/david-gilmour",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/pinkfloyd/comments/znvqzf/what_effects_should_i_use_on_the_comfortably_numb/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation.",
+          "Delaytempo/-zeit nicht belegt; konservativer Startwert."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Match CL",
+          "selected": "amp-match-cl",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DST",
+          "desired": "Sora Fuzz",
+          "selected": "dst-sora-fuzz",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "MOD",
+          "desired": "Jet",
+          "selected": "mod-jet",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "MOD",
+          "desired": "V-Roto",
+          "selected": null,
+          "exact": false,
+          "reason": "Nur ein Modell pro Block; zuerst genannter charakteristischer Effekt hat Vorrang."
+        },
+        {
+          "block": "DLY",
+          "desired": "Pure",
+          "selected": "delay",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "DST",
+          "key": "dst-sora-fuzz",
+          "params": [
+            50,
+            42,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-match-cl",
+          "params": [
+            31,
+            60,
+            48,
+            65,
+            75,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            0,
+            4,
+            2,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "MOD",
+          "key": "mod-jet",
+          "params": [
+            35,
+            0.30000001192092896,
+            50,
+            50,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DLY",
+          "key": "delay",
+          "params": [
+            19,
+            380,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            5,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Blockkonflikt MOD: V-Roto kann nicht zusätzlich aktiv sein.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Blockkonflikt MOD: V-Roto kann nicht zusätzlich aktiv sein."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "role": "rhythm",
+      "family": "marshall",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Sweet Child O' Mine",
+        "artist": "Guns N' Roses",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1980s",
+        "originalGear": [
+          "1977 Marshall Super Lead 100-watt model 1959 (SIR #39, 'Superkill' mod by Frank Levi & Glenn Buckley)",
+          "Mid-'80s Kris Derrig '59 Les Paul Standard replica",
+          "Studio recording, Appetite for Destruction (1987), riff section. Guitar plugged into Channel 1 top input. Cabinet: Marshall 1960 4x12 with Celestion Vintage 30 speakers. Tuned down half step to Eb Standard."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 8,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 5.5,
+            "mid": 7.5,
+            "treble": 7,
+            "presence": 7
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 2,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/sweet-child-o-mine--guns-n-roses--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/artists/tone-secrets-behind-welcome-jungle-guns-roses-slash-gnr-appetite-destruction",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/slashs-guitar-gear-everything-you-need-to-nail-the-guns-n-roses-legends-sound",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/GuitarAmps/comments/5w4h0j/sweet_child_o_mine_guitar_amp_settings/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 50JP",
+          "selected": "amp-uk-50jp",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "UK GRN 4x12",
+          "selected": "cab-uk-grn-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-uk-50jp",
+          "params": [
+            80,
+            70,
+            48,
+            55,
+            75,
+            70,
+            80,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-uk-grn-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            1,
+            -2,
+            4,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            2,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "role": "lead",
+      "family": "marshall",
+      "effect": "wah",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Sweet Child O' Mine",
+        "artist": "Guns N' Roses",
+        "section": "solo",
+        "role": "lead",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1980s",
+        "originalGear": [
+          "1977 Marshall Super Lead model 1959 (modded 'Superkill')",
+          "Mid-'80s Kris Derrig '59 Les Paul Standard replica",
+          "Studio recording, Appetite for Destruction (1987). Used bridge pickup for solo. Amp modded by Frank Levi and Glenn Buckley. Cabinet: Marshall 1960 4x12 with Celestion Vintage 30 speakers."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 8.5,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 5.5,
+            "mid": 7.5,
+            "treble": 7,
+            "presence": 7
+          },
+          "compression": "high",
+          "sustain": "high",
+          "dynamics": "compressed",
+          "effects": [
+            "wah"
+          ],
+          "delay": {
+            "enabled": true,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 19,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 2,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/sweet-child-o-mine--guns-n-roses--solo--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/artists/tone-secrets-behind-welcome-jungle-guns-roses-slash-gnr-appetite-destruction",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.ultimate-guitar.com/forum/showthread.php?t=359919",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/slashs-guitar-gear-everything-you-need-to-nail-the-guns-n-roses-legends-sound",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/best-pedals-for-classic-rock",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation.",
+          "Delaytempo/-zeit nicht belegt; konservativer Startwert."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 50JP",
+          "selected": "amp-uk-50jp",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "UK GRN 4x12",
+          "selected": "cab-uk-grn-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "PRE",
+          "desired": "C-Wah",
+          "selected": "pre-c-wah",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DLY",
+          "desired": "Pure",
+          "selected": "delay",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "PRE",
+          "key": "pre-c-wah",
+          "params": [
+            50,
+            50,
+            48,
+            50,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-uk-50jp",
+          "params": [
+            85,
+            70,
+            48,
+            55,
+            75,
+            70,
+            85,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-uk-grn-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            1,
+            -2,
+            4,
+            2,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DLY",
+          "key": "delay",
+          "params": [
+            19,
+            380,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            2,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Wah: feste Position/Auto-Filter ist keine aufgezeichnete Pedalbewegung; EXP im sicheren Exportprofil gesperrt.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Wah: feste Position/Auto-Filter ist keine aufgezeichnete Pedalbewegung; EXP im sicheren Exportprofil gesperrt."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Under the Bridge",
+      "artist": "Red Hot Chili Peppers",
+      "role": "clean",
+      "family": "marshall",
+      "effect": "compressor",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Under the Bridge",
+        "artist": "Red Hot Chili Peppers",
+        "section": "clean variation",
+        "role": "clean",
+        "variantKind": "alternative",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Marshall Silver Jubilee 2555 (studio recording, 1991)",
+          "1962 Fender Stratocaster",
+          "Studio recording for 'Under the Bridge' (1991). John Frusciante used his 1962 Fender Stratocaster into a Marshall Silver Jubilee 2555 head. No evidence of live/tour gear or alternate guitars for the riff section. All info is for the original studio version."
+        ],
+        "pickup": "Neck pickup",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 6.5,
+            "treble": 7.5,
+            "presence": 5
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [
+            "compressor"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 10,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/under-the-bridge--red-hot-chili-peppers--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/Guitar/comments/60hwel/question_under_the_bridge_tone/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/RedHotChiliPeppers/comments/3oqao0/amp_setting_for_a_john_frusciante_sound/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/john-frusciante-best-red-hot-chili-peppers-guitar-moments",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.ultimate-guitar.com/forum/showthread.php?t=365795",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/RedHotChiliPeppers/comments/hyhpib/red_hot_chili_peppers_under_the_bridge_i/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Diese Rolle ist nicht durch einen passenden Datensatz-Part belegt; musikalische Alternative.",
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.6000000000000001 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 45",
+          "selected": "amp-uk-45",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "PRE",
+          "desired": "COMP",
+          "selected": "pre-off",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "PRE",
+          "key": "pre-off",
+          "params": [
+            20,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-uk-45",
+          "params": [
+            30,
+            50,
+            48,
+            60,
+            65,
+            75,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            0,
+            2,
+            0,
+            4,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            10,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "My Own Summer (Shove It)",
+      "artist": "Deftones",
+      "role": "rhythm",
+      "family": "mesa",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "My Own Summer (Shove It)",
+        "artist": "Deftones",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "metal",
+        "era": "1990s",
+        "originalGear": [
+          "Mesa/Boogie Dual Rectifier (Rackmount, Rev F or G, late 1990s studio model)",
+          "ESP Stef B-7 (custom 7-string, early version, likely with Seymour Duncan JB bridge pickup)",
+          "Studio recording, 1997. Gear confirmed for 'Around the Fur' era; live and later rigs differ. No evidence of pedals on the original studio rhythm tone—distortion from amp. Tuning is Drop Db (Db Ab Db Gb Bb Eb)."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 8,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 6.5,
+            "mid": 3.5,
+            "treble": 6,
+            "presence": 5.5
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "dry",
+            "mix": 0,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/my-own-summer-shove-it--deftones--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/deftones/comments/qiwksa/my_own_summer_guitar_toneamp_settings/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarpedals/comments/14gn76c/deftones_guitar_tone/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/Guitar/comments/1f0m15y/how_do_i_make_my_amp_settings_sound_like_deftones/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.premierguitar.com/videos/rig-rundown/deftones",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Mess DualM",
+          "selected": "amp-mess-dualm",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            28,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-mess-dualm",
+          "params": [
+            80,
+            55,
+            48,
+            65,
+            35,
+            60,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-mess-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            -2,
+            -2,
+            0,
+            2,
+            48,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Creep",
+      "artist": "Radiohead",
+      "role": "clean",
+      "family": "mesa",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Creep",
+        "artist": "Radiohead",
+        "section": "clean variation",
+        "role": "clean",
+        "variantKind": "alternative",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Mesa/Boogie Dual Rectifier Trem-O-Verb Combo Amp",
+          "Fender Telecaster (Jonny Greenwood's main guitar on 'Creep')",
+          "Studio recording, 1992. Distorted riff/chorus section. Amp set for heavy distortion, no tremolo. No evidence of additional pedals except likely Marshall Shredmaster for distortion. Settings estimated based on amp type, era, and genre. No evidence of time-based or modulation effects in the riff section."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3.8,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 7,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 8,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/creep--radiohead--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/albums/radiohead-creep",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarpedals/comments/z9ea16/npd_king_of_gear_oxford_drive/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarpedals/comments/1h2utsv/tone_recipe_radiohead/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Diese Rolle ist nicht durch einen passenden Datensatz-Part belegt; musikalische Alternative.",
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "L-Star CL",
+          "selected": "amp-l-star-cl",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "amp-l-star-cl",
+          "params": [
+            38,
+            60,
+            48,
+            60,
+            70,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            0,
+            3,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            8,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Creep",
+      "artist": "Radiohead",
+      "role": "rhythm",
+      "family": "mesa",
+      "effect": "distortion",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Creep",
+        "artist": "Radiohead",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Mesa/Boogie Dual Rectifier Trem-O-Verb Combo Amp",
+          "Fender Telecaster (Jonny Greenwood's main guitar on 'Creep')",
+          "Studio recording, 1992. Distorted riff/chorus section. Amp set for heavy distortion, no tremolo. No evidence of additional pedals except likely Marshall Shredmaster for distortion. Settings estimated based on amp type, era, and genre. No evidence of time-based or modulation effects in the riff section."
+        ],
+        "pickup": "Bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 7,
+          "ampFamily": "mesa",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 6,
+            "mid": 7,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [
+            "distortion"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 4,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/creep--radiohead--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/albums/radiohead-creep",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarpedals/comments/z9ea16/npd_king_of_gear_oxford_drive/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/guitarpedals/comments/1h2utsv/tone_recipe_radiohead/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Mess DualV",
+          "selected": "amp-mess-dualv",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Mess 4x12",
+          "selected": "cab-mess-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DST",
+          "desired": "Darktale",
+          "selected": "black-tail",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DST",
+          "key": "black-tail",
+          "params": [
+            63,
+            30,
+            46,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-mess-dualv",
+          "params": [
+            38,
+            60,
+            48,
+            60,
+            70,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-mess-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            2,
+            -2,
+            3,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            4,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Pride and Joy",
+      "artist": "Stevie Ray Vaughan & Double Trouble",
+      "role": "rhythm",
+      "family": "fender",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Pride and Joy",
+        "artist": "Stevie Ray Vaughan & Double Trouble",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "blues",
+        "era": "1980s",
+        "originalGear": [
+          "Fender Vibroverb (Blackface, 1964) and Dumble Dumbleland Special (studio recording, only one Vibroverb miked for main riff)",
+          "1963 Fender Stratocaster 'Number One'",
+          "Studio recording, 1983, Texas Flood sessions at Jackson Browne’s Down Town Studio. Only one Vibroverb was miked for the main riff; Dumble Dumbleland Special also used for its tight, big clean tones. No overdubs, live in studio. Ibanez Tube Screamer TS9 only used for solos, not riff."
+        ],
+        "pickup": "Position 4 (neck + middle)",
+        "guitarTone": {
+          "gainCharacter": "crunch",
+          "gain": 4,
+          "ampFamily": "fender",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 7,
+            "mid": 7,
+            "treble": 6,
+            "presence": 5
+          },
+          "compression": "medium",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 6,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/pride-and-joy--stevie-ray-vaughan-double-trouble--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/artists/tonal-recall-part-1",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/magazine/blues-power-depth-guide-amps-and-effect-pedals-stevie-ray-vaughan-s-arsenal",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/stevie-ray-vaughan-10-best-performances",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.reddit.com/r/AmpliTube/comments/1ke5cvb/i_think_i_nailed_pride_and_joys_tone_by_srv/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.8 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Tweedy",
+          "selected": "tweed",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "tweed",
+          "params": [
+            40,
+            60,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            3,
+            0,
+            3,
+            0,
+            2,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            6,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Folsom Prison Blues",
+      "artist": "Johnny Cash",
+      "role": "rhythm",
+      "family": "fender",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Folsom Prison Blues",
+        "artist": "Johnny Cash",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "country",
+        "era": "1950s",
+        "originalGear": [
+          "Fender",
+          "Fender Telecaster / acoustic",
+          ""
+        ],
+        "pickup": "bridge pickup",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3,
+          "ampFamily": "fender",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 6,
+            "treble": 7,
+            "presence": 5
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 12,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/folsom-prison-blues--johnny-cash--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence medium ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Dark Twin",
+          "selected": "twin",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "twin",
+          "params": [
+            30,
+            48,
+            50,
+            60,
+            70,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            0,
+            0,
+            2,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            12,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Back in Black",
+      "artist": "AC/DC",
+      "role": "rhythm",
+      "family": "marshall",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Back in Black",
+        "artist": "AC/DC",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "hard rock",
+        "era": "1980s",
+        "originalGear": [
+          "100-watt Marshall Super Lead (Plexi) / Marshall 2203 JMP — power-amp saturation, NOT a high-gain preamp",
+          "",
+          "Gibson SG (late-’60s / 1967 Standard) with low-output Seymour Duncan humbuckers; NO pedals — guitar straight into the amp. Roll the guitar volume back for rhythm, up to 10 for solos."
+        ],
+        "pickup": "bridge humbucker (low-output)",
+        "guitarTone": {
+          "gainCharacter": "crunch",
+          "gain": 5,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 6,
+            "treble": 5.5,
+            "presence": 3.5
+          },
+          "compression": "medium",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 2,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/back-in-black--ac-dc--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://musicstrive.com/angus-young-amp-settings/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/gear/the-secrets-behind-angus-youngs-guitar-tone-on-acdcs-hells-bells",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.groundguitar.com/angus-young-gear/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.82 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 50JP",
+          "selected": "amp-uk-50jp",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "UK GRN 4x12",
+          "selected": "cab-uk-grn-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "amp-uk-50jp",
+          "params": [
+            50,
+            35,
+            48,
+            50,
+            60,
+            55,
+            50,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-uk-grn-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            0,
+            -2,
+            2,
+            0,
+            1,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            2,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Only Shallow",
+      "artist": "My Bloody Valentine",
+      "role": "rhythm",
+      "family": "fender",
+      "effect": "tremolo",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Only Shallow",
+        "artist": "My Bloody Valentine",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Amp distortion (Fender Showman / Burman) with amp TREMOLO running",
+          "",
+          "The definitive shoegaze tone. Kevin Shields’ \"glide guitar\": strum a Jazzmaster while constantly working the tremolo BAR so the pitch warps. Recorded through amps with their TREMOLO shaking at different rates, plus a Yamaha SPX90 REVERSE REVERB. Modal tuning; the riff is barre chords (F5-G5-Bb5-C5). It’s a thick, washed, pitch-warping wall of sound."
+        ],
+        "pickup": "bridge/neck (Jazzmaster, washed)",
+        "guitarTone": {
+          "gainCharacter": "distortion",
+          "gain": 6,
+          "ampFamily": "fender",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 5,
+            "treble": 6,
+            "presence": 5
+          },
+          "compression": "medium",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [
+            "distortion",
+            "tremolo"
+          ],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 8,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/only-shallow--my-bloody-valentine--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.soundonsound.com/techniques/classic-tracks-my-bloody-valentine-only-shallow",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://faroutmagazine.co.uk/kevin-shields-my-bloody-valentine-explains-his-guitar-technique/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://ragajunglism.org/tunings/menu/only-shallow/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.74 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Tweedy",
+          "selected": "tweed",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DST",
+          "desired": "Darktale",
+          "selected": "black-tail",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "MOD",
+          "desired": "Bias Trem",
+          "selected": "mod-bias-trem",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "NR",
+          "key": "gate",
+          "params": [
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DST",
+          "key": "black-tail",
+          "params": [
+            54,
+            40,
+            46,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "tweed",
+          "params": [
+            36,
+            60,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "MOD",
+          "key": "mod-bias-trem",
+          "params": [
+            35,
+            3.5,
+            48,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            8,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Le Freak",
+      "artist": "Chic",
+      "role": "rhythm",
+      "family": "fender",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Le Freak",
+        "artist": "Chic",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1970s",
+        "originalGear": [
+          "Ultra-clean Fender Deluxe Reverb (or direct into the desk) — bass reduced",
+          "",
+          "Nile Rodgers’ definitive funk tone: a Fender Stratocaster on the NECK pickup ONLY (volume 10, tone 10), picking close to the neck, into an ultra-clean Fender Deluxe Reverb — often blended with a direct-to-desk signal with the bass rolled off. The sound is all in his percussive muted-string \"chucking\" and tight 3-string voicings."
+        ],
+        "pickup": "neck only (bright, clean funk)",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 1,
+          "ampFamily": "fender",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 3,
+            "mid": 5,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 6,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/le-freak--chic--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/the-secrets-behind-nile-rodgers-tone-on-chics-le-freak",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/nile-rodgers",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://musicstrive.com/nile-rodgers-guitar-tone/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.79 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Dark Twin",
+          "selected": "twin",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Hall",
+          "selected": "hall",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "twin",
+          "params": [
+            10,
+            48,
+            30,
+            50,
+            70,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            -3,
+            0,
+            0,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "hall",
+          "params": [
+            6,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Blitzkrieg Bop",
+      "artist": "Ramones",
+      "role": "rhythm",
+      "family": "marshall",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Blitzkrieg Bop",
+        "artist": "Ramones",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "punk",
+        "era": "1970s",
+        "originalGear": [
+          "Marshall Super Lead / JCM800 2203 — bright, cutting, NO pedals",
+          "",
+          "Johnny Ramone’s sound: a 1965 White Mosrite Ventures II straight into a Marshall, guitar TONE on full (max treble), NO effects at all. Bright and cutting — mids and highs emphasised, lows rolled back. The whole thing is relentless downstroke power chords."
+        ],
+        "pickup": "bridge (full treble, bright & cutting)",
+        "guitarTone": {
+          "gainCharacter": "crunch",
+          "gain": 5.5,
+          "ampFamily": "marshall",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 4,
+            "mid": 6,
+            "treble": 7.5,
+            "presence": 6.5
+          },
+          "compression": "medium",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 2,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/blitzkrieg-bop--ramones--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarchalk.com/johnny-ramone-amp-settings/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://musicstrive.com/ramones-guitar-tone/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/johnny-ramone",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.78 ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "UK 50JP",
+          "selected": "amp-uk-50jp",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "UK GRN 4x12",
+          "selected": "cab-uk-grn-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "amp-uk-50jp",
+          "params": [
+            55,
+            65,
+            48,
+            40,
+            60,
+            75,
+            55,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-uk-grn-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            -1,
+            -2,
+            2,
+            0,
+            4,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            2,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Your Hand in Mine",
+      "artist": "Explosions in the Sky",
+      "role": "rhythm",
+      "family": "fender",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Your Hand in Mine",
+        "artist": "Explosions in the Sky",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "post-rock",
+        "era": "2000s",
+        "originalGear": [
+          "Fender (clean-to-edge)",
+          "Telecaster",
+          ""
+        ],
+        "pickup": "neck pickup",
+        "guitarTone": {
+          "gainCharacter": "crunch",
+          "gain": 4,
+          "ampFamily": "fender",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 6,
+            "treble": 6,
+            "presence": 5
+          },
+          "compression": "medium",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 12,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/your-hand-in-mine--explosions-in-the-sky--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence medium ist keine eigene Verifikation."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Tweedy",
+          "selected": "tweed",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "Dark Twin 2x12",
+          "selected": "double-cab",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "AMP",
+          "key": "tweed",
+          "params": [
+            40,
+            60,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "double-cab",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            0,
+            0,
+            2,
+            0,
+            2,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            12,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": true,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    },
+    {
+      "song": "Plug In Baby",
+      "artist": "Muse",
+      "role": "rhythm",
+      "family": "vox",
+      "effect": "fuzz",
+      "origin": "licensed-dataset",
+      "intent": {
+        "version": 1,
+        "song": "Plug In Baby",
+        "artist": "Muse",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "alternative rock",
+        "era": "2000s",
+        "originalGear": [
+          "Vox AC30 blended with Diezel VH4 (+ Marshall DSL100); later Kemper / Axe-FX",
+          "",
+          "Manson custom guitar with built-in Z.Vex Fuzz Factory; fuzz-forward high gain."
+        ],
+        "pickup": "bridge humbucker (Manson)",
+        "guitarTone": {
+          "gainCharacter": "fuzz",
+          "gain": 7.5,
+          "ampFamily": "vox",
+          "cabinetCharacter": "4x12",
+          "eqProfile": {
+            "bass": 4.5,
+            "mid": 6.5,
+            "treble": 7,
+            "presence": 6
+          },
+          "compression": "high",
+          "sustain": "medium",
+          "dynamics": "compressed",
+          "effects": [
+            "fuzz"
+          ],
+          "delay": {
+            "enabled": true,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 19,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "room",
+            "mix": 3,
+            "decay": 25
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/plug-in-baby--muse--riff--distorted--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarchalk.com/muse-matthew-bellamy-amp-settings/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/matthew-bellamy",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://mixdownmag.com.au/features/gear-rundown-matt-bellamy/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.78 ist keine eigene Verifikation.",
+          "Delaytempo/-zeit nicht belegt; konservativer Startwert."
+        ]
+      },
+      "desired": [
+        {
+          "block": "AMP",
+          "desired": "Foxy 30TB",
+          "selected": "amp-foxy-30tb",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "CAB",
+          "desired": "UK GRN 4x12",
+          "selected": "cab-uk-grn-4x12",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DST",
+          "desired": "Sora Fuzz",
+          "selected": "dst-sora-fuzz",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "DLY",
+          "desired": "Pure",
+          "selected": "delay",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        },
+        {
+          "block": "RVB",
+          "desired": "Room",
+          "selected": "rvb-room",
+          "exact": true,
+          "reason": "Explizite FXID und Parameterplätze im veröffentlichten Suite-Mapping; Software-Roundtrip, kein Gerätetest."
+        }
+      ],
+      "chain": [
+        {
+          "block": "DST",
+          "key": "dst-sora-fuzz",
+          "params": [
+            75,
+            42,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "key": "amp-foxy-30tb",
+          "params": [
+            36,
+            30,
+            48,
+            45,
+            70,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "key": "cab-uk-grn-4x12",
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "key": "eq",
+          "params": [
+            -1,
+            -2,
+            2,
+            0,
+            3,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DLY",
+          "key": "delay",
+          "params": [
+            19,
+            380,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "key": "rvb-room",
+          "params": [
+            3,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "quality": {
+        "formatValidated": true,
+        "fixtureProfileValidated": true,
+        "musicallyPlausible": false,
+        "sourceBased": true,
+        "hardwareTested": false,
+        "listeningTested": false,
+        "issues": [
+          "Fuzz Factory: Sora Fuzz/Fuzz Face bildet Gate, Oszillation und variable Schaltung nicht vollständig ab.",
+          "Veröffentlichtes Suite-Mapping; Hardware, reale Parameterwirkung und Klangähnlichkeit nicht getestet."
+        ]
+      },
+      "unsupported": [
+        "Fuzz Factory: Sora Fuzz/Fuzz Face bildet Gate, Oszillation und variable Schaltung nicht vollständig ab."
+      ],
+      "roundtrip": true,
+      "bytes": 552,
+      "hardwareTested": false,
+      "listeningTested": false
+    }
+  ],
+  "similarityWarnings": []
+}

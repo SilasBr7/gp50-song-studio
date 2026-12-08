@@ -1,0 +1,651 @@
+{
+  "productionUrl": "https://gp50-song-studio.vercel.app",
+  "productionAsset": "index-BUanZnVl.js",
+  "productionSourceArchive": true,
+  "newEngine": "tone-engine-2.0.1",
+  "paidCalls": 0,
+  "hardwareTests": 0,
+  "listeningTests": 0,
+  "rows": [
+    {
+      "role": "clean",
+      "before": [
+        {
+          "block": "AMP",
+          "modelKey": "twin",
+          "enabled": true,
+          "params": [
+            18,
+            45,
+            50,
+            55,
+            65,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "modelKey": "double-cab",
+          "enabled": true,
+          "params": [
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "modelKey": "studio",
+          "enabled": true,
+          "params": [
+            12,
+            0,
+            35,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "after": [
+        {
+          "block": "AMP",
+          "modelKey": "twin",
+          "enabled": true,
+          "params": [
+            29,
+            48,
+            42,
+            54,
+            57,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "modelKey": "double-cab",
+          "enabled": true,
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "modelKey": "eq",
+          "enabled": true,
+          "params": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "modelKey": "hall",
+          "enabled": true,
+          "params": [
+            12,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "intent": {
+        "version": 1,
+        "song": "Iris",
+        "artist": "Goo Goo Dolls",
+        "section": "riff",
+        "role": "clean",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Matchless HC-30 (loud, chimey) — droning open tuning",
+          "",
+          "IMPORTANT: Iris uses an unusual tuning — B D D D D D (6th string down to B, every other string to D), which is what creates the huge ringing drone. John Rzeznik plays it through a loud Matchless HC-30 (a Guild Songbird acoustic-electric on the record). Lush, ringing, mostly clean with bigger, slightly-driven choruses."
+        ],
+        "pickup": "neck/middle (ringing, open)",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3,
+          "ampFamily": "boutique",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 5.5,
+            "treble": 6.5,
+            "presence": 5.5
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 12,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/iris--goo-goo-dolls--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/john-rzeznik-goo-goo-dolls-tunings",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/john-rzeznik",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://ragajunglism.org/tunings/menu/iris/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.77 ist keine eigene Verifikation."
+        ]
+      },
+      "unsupported": [
+        "AMP Match CL: offizielle Identität nicht exportverifiziert; twin.",
+        "CAB Dark Twin 2x12: offizielle Identität nicht exportverifiziert; double-cab.",
+        "RVB Hall: offizielle Identität nicht exportverifiziert; hall."
+      ]
+    },
+    {
+      "role": "rhythm",
+      "before": [
+        {
+          "block": "NR",
+          "modelKey": "gate",
+          "enabled": true,
+          "params": [
+            32,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DST",
+          "modelKey": "black-tail",
+          "enabled": true,
+          "params": [
+            27,
+            52,
+            46,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "modelKey": "tweed",
+          "enabled": true,
+          "params": [
+            42,
+            51,
+            44,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "modelKey": "double-cab",
+          "enabled": true,
+          "params": [
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "modelKey": "studio",
+          "enabled": true,
+          "params": [
+            12,
+            0,
+            35,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "after": [
+        {
+          "block": "AMP",
+          "modelKey": "twin",
+          "enabled": true,
+          "params": [
+            29,
+            48,
+            42,
+            54,
+            57,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "modelKey": "double-cab",
+          "enabled": true,
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "modelKey": "eq",
+          "enabled": true,
+          "params": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "modelKey": "hall",
+          "enabled": true,
+          "params": [
+            12,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "intent": {
+        "version": 1,
+        "song": "Iris",
+        "artist": "Goo Goo Dolls",
+        "section": "riff",
+        "role": "rhythm",
+        "variantKind": "song-reference",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Matchless HC-30 (loud, chimey) — droning open tuning",
+          "",
+          "IMPORTANT: Iris uses an unusual tuning — B D D D D D (6th string down to B, every other string to D), which is what creates the huge ringing drone. John Rzeznik plays it through a loud Matchless HC-30 (a Guild Songbird acoustic-electric on the record). Lush, ringing, mostly clean with bigger, slightly-driven choruses."
+        ],
+        "pickup": "neck/middle (ringing, open)",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3,
+          "ampFamily": "boutique",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 5.5,
+            "treble": 6.5,
+            "presence": 5.5
+          },
+          "compression": "low",
+          "sustain": "medium",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 12,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/iris--goo-goo-dolls--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/john-rzeznik-goo-goo-dolls-tunings",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/john-rzeznik",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://ragajunglism.org/tunings/menu/iris/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.77 ist keine eigene Verifikation."
+        ]
+      },
+      "unsupported": [
+        "AMP Match CL: offizielle Identität nicht exportverifiziert; twin.",
+        "CAB Dark Twin 2x12: offizielle Identität nicht exportverifiziert; double-cab.",
+        "RVB Hall: offizielle Identität nicht exportverifiziert; hall."
+      ]
+    },
+    {
+      "role": "lead",
+      "before": [
+        {
+          "block": "NR",
+          "modelKey": "gate",
+          "enabled": true,
+          "params": [
+            32,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DST",
+          "modelKey": "black-tail",
+          "enabled": true,
+          "params": [
+            27,
+            52,
+            46,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "AMP",
+          "modelKey": "tweed",
+          "enabled": true,
+          "params": [
+            42,
+            51,
+            44,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "modelKey": "double-cab",
+          "enabled": true,
+          "params": [
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "DLY",
+          "modelKey": "delay",
+          "enabled": true,
+          "params": [
+            16,
+            380,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "modelKey": "studio",
+          "enabled": true,
+          "params": [
+            12,
+            0,
+            35,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "after": [
+        {
+          "block": "AMP",
+          "modelKey": "twin",
+          "enabled": true,
+          "params": [
+            29,
+            48,
+            42,
+            57,
+            57,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "CAB",
+          "modelKey": "double-cab",
+          "enabled": true,
+          "params": [
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "EQ",
+          "modelKey": "eq",
+          "enabled": true,
+          "params": [
+            0,
+            0,
+            1,
+            2,
+            1,
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "block": "RVB",
+          "modelKey": "hall",
+          "enabled": true,
+          "params": [
+            12,
+            50,
+            55,
+            0,
+            50,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "intent": {
+        "version": 1,
+        "song": "Iris",
+        "artist": "Goo Goo Dolls",
+        "section": "lead variation",
+        "role": "lead",
+        "variantKind": "alternative",
+        "genre": "rock",
+        "era": "1990s",
+        "originalGear": [
+          "Matchless HC-30 (loud, chimey) — droning open tuning",
+          "",
+          "IMPORTANT: Iris uses an unusual tuning — B D D D D D (6th string down to B, every other string to D), which is what creates the huge ringing drone. John Rzeznik plays it through a loud Matchless HC-30 (a Guild Songbird acoustic-electric on the record). Lush, ringing, mostly clean with bigger, slightly-driven choruses."
+        ],
+        "pickup": "neck/middle (ringing, open)",
+        "guitarTone": {
+          "gainCharacter": "clean",
+          "gain": 3,
+          "ampFamily": "boutique",
+          "cabinetCharacter": "combo",
+          "eqProfile": {
+            "bass": 5,
+            "mid": 6,
+            "treble": 6.5,
+            "presence": 5.5
+          },
+          "compression": "low",
+          "sustain": "high",
+          "dynamics": "open",
+          "effects": [],
+          "delay": {
+            "enabled": false,
+            "style": "digital",
+            "bpm": null,
+            "subdivision": "quarter",
+            "timeMs": null,
+            "mix": 0,
+            "feedback": 24
+          },
+          "reverb": {
+            "style": "hall",
+            "mix": 12,
+            "decay": 55
+          }
+        },
+        "references": [
+          {
+            "url": "https://guitartoneadapt.com/tone/iris--goo-goo-dolls--riff--clean--guitar/",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://www.guitarworld.com/features/john-rzeznik-goo-goo-dolls-tunings",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://equipboard.com/pros/john-rzeznik",
+            "origin": "dataset",
+            "context": "unspecified"
+          },
+          {
+            "url": "https://ragajunglism.org/tunings/menu/iris/",
+            "origin": "dataset",
+            "context": "unspecified"
+          }
+        ],
+        "uncertainties": [
+          "Diese Rolle ist nicht durch einen passenden Datensatz-Part belegt; musikalische Alternative.",
+          "Datensatzquellen nicht inhaltlich nachgeprüft; Confidence 0.77 ist keine eigene Verifikation."
+        ]
+      },
+      "unsupported": [
+        "AMP Match CL: offizielle Identität nicht exportverifiziert; twin.",
+        "CAB Dark Twin 2x12: offizielle Identität nicht exportverifiziert; double-cab.",
+        "RVB Hall: offizielle Identität nicht exportverifiziert; hall."
+      ]
+    }
+  ]
+}

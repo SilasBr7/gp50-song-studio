@@ -1,0 +1,14 @@
+
+> gp50-song-studio@0.2.0 build
+> tsc --noEmit && vite build && node scripts/source-archive.mjs
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 43 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.66 kB │ gzip:   0.42 kB
+dist/assets/index-CD6mzno2.css     33.76 kB │ gzip:   8.07 kB
+dist/assets/index-MJEHtWCv.js   1,326.41 kB │ gzip: 305.63 kB
+✓ built in 853ms
+Offline shell 7b62c7fa56af1908 · 11 assets · source.tar.gz included

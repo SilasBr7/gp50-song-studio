@@ -1,0 +1,54 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> gp50-song-studio@0.3.0 build
+> npm run lint && tsc --noEmit && vite build && node scripts/build-api.mjs && node scripts/benchmark.ts && node scripts/acceptance.ts && node scripts/source-archive.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> gp50-song-studio@0.3.0 lint
+> eslint .
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 50 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.66 kB │ gzip:   0.42 kB
+dist/assets/index-CybmO790.css     34.79 kB │ gzip:   8.25 kB
+dist/assets/index-Dmyi6KEh.js   1,383.29 kB │ gzip: 318.07 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.23s
+Serverless API bundled for Node 24; environment secrets resolved at runtime only.
+{"song":"My Own Prison","role":"rhythm","origin":"authored-test-hypothesis","target":["Mess DualV","Mess 4x12"],"chain":["gate","amp-mess-dualv","cab-mess-4x12","eq"],"roundtrip":true,"unsupported":["Keine überprüfbare Songquelle: musikalische Hypothese, keine Studio-Rekonstruktion."]}
+{"song":"My Own Prison","role":"lead","origin":"authored-test-hypothesis","target":["Tweedy","Dark Twin 2x12","Jet"],"chain":["tweed","double-cab","eq","mod-jet"],"roundtrip":true,"unsupported":["Keine überprüfbare Songquelle: musikalische Hypothese, keine Studio-Rekonstruktion."]}
+{"song":"Numb","role":"rhythm","origin":"licensed-dataset","target":["Mess DualM","Mess 4x12","Room"],"chain":["gate","amp-mess-dualm","cab-mess-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Mayonaise","role":"rhythm","origin":"licensed-dataset","target":["UK 800","UK GRN 4x12","Sora Fuzz","Room"],"chain":["dst-sora-fuzz","amp-uk-800","cab-uk-grn-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":["Big Muff wird durch Fuzz-Face-Familie angenähert: andere Fuzz-Topologie, kein identischer Muff-Sound. SnapTone mit belegtem Capture wäre genauer."]}
+{"song":"Mayonaise","role":"clean","origin":"licensed-dataset","target":["UK 45","Dark Twin 2x12","Hall"],"chain":["amp-uk-45","double-cab","eq","hall"],"roundtrip":true,"unsupported":[]}
+{"song":"Master of Puppets","role":"rhythm","origin":"licensed-dataset","target":["Mess DualM","Mess 4x12","Room"],"chain":["gate","amp-mess-dualm","cab-mess-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":["AMP Gain: Ziel 90 auf dokumentierten Teilbereich 0–85 begrenzt.","Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."]}
+{"song":"Master of Puppets","role":"lead","origin":"licensed-dataset","target":["UK 800","UK GRN 4x12","C-Wah","Room"],"chain":["gate","pre-c-wah","amp-uk-800","cab-uk-grn-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":["Wah: feste Position/Auto-Filter ist keine aufgezeichnete Pedalbewegung; EXP im sicheren Exportprofil gesperrt."]}
+{"song":"Come As You Are","role":"rhythm","origin":"licensed-dataset","target":["Bellman 59N","Dark Twin 2x12","A-Chorus","Hall"],"chain":["amp-bellman-59n","double-cab","eq","chorus","hall"],"roundtrip":true,"unsupported":[]}
+{"song":"Smells Like Teen Spirit","role":"clean","origin":"licensed-dataset","target":["L-Star CL","Mess 4x12","A-Chorus","Hall"],"chain":["amp-l-star-cl","cab-mess-4x12","eq","chorus","hall"],"roundtrip":true,"unsupported":["Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."]}
+{"song":"Smells Like Teen Spirit","role":"rhythm","origin":"licensed-dataset","target":["Mess DualV","Mess 4x12","SM Dist"],"chain":["gate","dst-sm-dist","amp-mess-dualv","cab-mess-4x12","eq"],"roundtrip":true,"unsupported":["Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."]}
+{"song":"Where the Streets Have No Name","role":"rhythm","origin":"licensed-dataset","target":["Foxy 30N","Foxy 2x12","Pure","Hall"],"chain":["amp-foxy-30n","cab-foxy-2x12","eq","delay","hall"],"roundtrip":true,"unsupported":["Referenz nennt zwei Delaystufen; GP-50 hat einen DLY-Block. Die rhythmische lange Stufe wird umgesetzt, zweite Stufe fehlt."]}
+{"song":"Comfortably Numb","role":"lead","origin":"licensed-dataset","target":["Match CL","Dark Twin 2x12","Sora Fuzz","Jet","V-Roto","Pure","Room"],"chain":["dst-sora-fuzz","amp-match-cl","double-cab","eq","mod-jet","delay","rvb-room"],"roundtrip":true,"unsupported":["Blockkonflikt MOD: V-Roto kann nicht zusätzlich aktiv sein."]}
+{"song":"Sweet Child O' Mine","role":"rhythm","origin":"licensed-dataset","target":["UK 50JP","UK GRN 4x12","Room"],"chain":["gate","amp-uk-50jp","cab-uk-grn-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Sweet Child O' Mine","role":"lead","origin":"licensed-dataset","target":["UK 50JP","UK GRN 4x12","C-Wah","Pure","Room"],"chain":["gate","pre-c-wah","amp-uk-50jp","cab-uk-grn-4x12","eq","delay","rvb-room"],"roundtrip":true,"unsupported":["Wah: feste Position/Auto-Filter ist keine aufgezeichnete Pedalbewegung; EXP im sicheren Exportprofil gesperrt."]}
+{"song":"Under the Bridge","role":"clean","origin":"licensed-dataset","target":["UK 45","Dark Twin 2x12","COMP","Hall"],"chain":["pre-off","amp-uk-45","double-cab","eq","hall"],"roundtrip":true,"unsupported":[]}
+{"song":"My Own Summer (Shove It)","role":"rhythm","origin":"licensed-dataset","target":["Mess DualM","Mess 4x12"],"chain":["gate","amp-mess-dualm","cab-mess-4x12","eq"],"roundtrip":true,"unsupported":[]}
+{"song":"Creep","role":"clean","origin":"licensed-dataset","target":["L-Star CL","Dark Twin 2x12","Hall"],"chain":["amp-l-star-cl","double-cab","eq","hall"],"roundtrip":true,"unsupported":[]}
+{"song":"Creep","role":"rhythm","origin":"licensed-dataset","target":["Mess DualV","Mess 4x12","Darktale","Room"],"chain":["gate","black-tail","amp-mess-dualv","cab-mess-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Pride and Joy","role":"rhythm","origin":"licensed-dataset","target":["Tweedy","Dark Twin 2x12","Room"],"chain":["tweed","double-cab","eq","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Folsom Prison Blues","role":"rhythm","origin":"licensed-dataset","target":["Dark Twin","Dark Twin 2x12","Hall"],"chain":["twin","double-cab","eq","hall"],"roundtrip":true,"unsupported":[]}
+{"song":"Back in Black","role":"rhythm","origin":"licensed-dataset","target":["UK 50JP","UK GRN 4x12","Room"],"chain":["amp-uk-50jp","cab-uk-grn-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Only Shallow","role":"rhythm","origin":"licensed-dataset","target":["Tweedy","Dark Twin 2x12","Darktale","Bias Trem","Room"],"chain":["gate","black-tail","tweed","double-cab","eq","mod-bias-trem","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Le Freak","role":"rhythm","origin":"licensed-dataset","target":["Dark Twin","Dark Twin 2x12","Hall"],"chain":["twin","double-cab","eq","hall"],"roundtrip":true,"unsupported":[]}
+{"song":"Blitzkrieg Bop","role":"rhythm","origin":"licensed-dataset","target":["UK 50JP","UK GRN 4x12","Room"],"chain":["amp-uk-50jp","cab-uk-grn-4x12","eq","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Your Hand in Mine","role":"rhythm","origin":"licensed-dataset","target":["Tweedy","Dark Twin 2x12","Room"],"chain":["tweed","double-cab","eq","rvb-room"],"roundtrip":true,"unsupported":[]}
+{"song":"Plug In Baby","role":"rhythm","origin":"licensed-dataset","target":["Foxy 30TB","UK GRN 4x12","Sora Fuzz","Pure","Room"],"chain":["dst-sora-fuzz","amp-foxy-30tb","cab-uk-grn-4x12","eq","delay","rvb-room"],"roundtrip":true,"unsupported":["Fuzz Factory: Sora Fuzz/Fuzz Face bildet Gate, Oszillation und variable Schaltung nicht vollständig ab."]}
+BENCHMARK_SUMMARY {"songs":20,"parts":26,"roundtrips":26,"hardwareTests":0,"listeningTests":0,"paidCalls":0,"suspiciousModelGroups":0}
+V3_ACCEPTANCE {"engine":"tone-engine-3.0.0","baselineCommit":"faf033b66ebcc84bf1cfe7a6a2782d7640758603","songs":36,"cases":72,"datasetCases":68,"hypothesisCases":4,"referenceParts":41,"alternatives":31,"roundtrips":72,"exportableModels":78,"uniqueSonicRecipes":72,"beforeUniqueSonicRecipes":71,"unchangedSonicRecipes":0,"originalSuspiciousGroups":6,"currentOriginalBenchmarkGroups":0,"nearPairs":53,"silentOppositions":0,"hardwareTests":0,"listeningTests":0,"liveAiCalls":0,"liveAiCostUsd":0}
+Offline shell d779a5c80baa3bc4 · 13 assets · source.tar.gz included

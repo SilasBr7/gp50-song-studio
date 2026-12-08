@@ -1,0 +1,13 @@
+.git/
+.vercel/
+.env
+.env.*
+gp50-song-studio/node_modules/
+gp50-song-studio/dist/
+gp50-song-studio/evidence/
+gp50-song-studio/.runtime/
+gp50-song-studio/.vercel/
+gp50-song-studio/.env
+gp50-song-studio/.env.*
+!gp50-song-studio/.env.example
+gp50-song-studio/.server/

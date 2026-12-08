@@ -1,0 +1,54 @@
+{
+  "audit_date": "2026-10-28",
+  "repository": "https://github.com/grzmol/VLTN-Tone-Studio",
+  "commit": "9591679ea3c41ec56938ff5af937af6c3ba2bdef",
+  "tracked_status": "",
+  "files": {
+    "npm-install.log": "a64efbe90cdafb23ad416af459a1341fbb2eff18be777326d140df45b5818eff",
+    "typecheck.log": "1f14aa65149e467f74d91217cefbec3de262b12ee9d1aec6c543249466c109ff",
+    "unit-tests.log": "ae9007b184caf98e45c93e266f0f82e2c29650c0e56f63d4c6918d4ac1841cc4",
+    "toolkit-tests.log": "e53c135cd9c1288bcd1b4a0590922eb0c52645faa5496045446c31e5cf3c1616",
+    "toolkit-explicit-tests.log": "e7ecd237c9b6d17737d2b2c2d7f5f39eaaf82d6834d2b64bddb92fed912b8dc6",
+    "build.log": "6c50f2175e6eb4c6cfaf94c77d75e51599e14346774f5bebcadaf1a27c268615",
+    "npm-audit.json": "72cb9b9d22c41b8f1168f889106efc3e4538c73f56c11ef7f986b9784242859b",
+    "dependency-paths.log": "4b9966685115a4a16916b85791e526814ac5f77936b5ad9ff795aecbbd70b175",
+    "audit-extra-tests.log": "1b56dfddd4af5996cd4ce74f99e25c12eb8a44787b31ace99082188badfa7857",
+    "audit-extra-results.json": "76d8d231300212ba57cfe12c8086436e4e511719cdd8e7e4874e87c34451c29c",
+    "audit-extra.test.ts": "04f63e09053f933129aa61ca39dda76a78f60a091b5140f3e782aa66fa7406a6",
+    "audit-vitest.config.mjs": "38c974c148c3a923a5d5452b3cf661f59cb91c85a071df2996c339e259af90bd",
+    "web-server.log": "6b9678f7ee78cda77bc3a583efff886ba2dd65219b4ca0981fec34d6727ef275",
+    "dependency-licenses.json": "cfb7576d83e31eb9593c007cc1d1dc3a4b78ac6861945183fad80420cf734a05"
+  },
+  "external_ble_source": {
+    "url": "https://rvalladares.com/gp5/gpscenes/bt.html",
+    "sha256": "95f5805cf8333d9eb773b65cfd6c2543ab53ebf5a6614af5c83c0c4a653049a3",
+    "bytes": 548708
+  },
+  "ci_runs": [
+    {
+      "sha": "9591679ea3c41ec56938ff5af937af6c3ba2bdef",
+      "conclusion": "success",
+      "url": "https://github.com/grzmol/VLTN-Tone-Studio/actions/runs/39635639900"
+    },
+    {
+      "sha": "99466c9e161942a1cb399efb2f56c8ef81792180",
+      "conclusion": "success",
+      "url": "https://github.com/grzmol/VLTN-Tone-Studio/actions/runs/39337480462"
+    },
+    {
+      "sha": "b4df925ead327bf834442b07e7b4784710249b0c",
+      "conclusion": "failure",
+      "url": "https://github.com/grzmol/VLTN-Tone-Studio/actions/runs/39334684910"
+    },
+    {
+      "sha": "8aae5c14edc13b5857b0ce42f277a420de0731bf",
+      "conclusion": "success",
+      "url": "https://github.com/grzmol/VLTN-Tone-Studio/actions/runs/38797360284"
+    },
+    {
+      "sha": "fdffba94b3d2faee1fe6ada20fe3799ae2c352a1",
+      "conclusion": "success",
+      "url": "https://github.com/grzmol/VLTN-Tone-Studio/actions/runs/38311725552"
+    }
+  ]
+}

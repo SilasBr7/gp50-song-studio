@@ -1,0 +1,8 @@
+
+> vltn-tone-studio@0.8.1 web
+> vite --config vite.web.config.ts --host 127.0.0.1
+
+
+  VITE v7.3.7  ready in 170 ms
+
+  ➜  Local:   http://127.0.0.1:5790/
