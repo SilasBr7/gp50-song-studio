@@ -1,0 +1,47 @@
+# GP-50 Capability Engine V4
+
+Implemented against main `713062fe947e7909f63c181e123bcc41ea420acc`. Engine `tone-engine-4.0.0`, catalog `gp50-published-map-4`, capability snapshot `gp50-capabilities-4`. **Physical GP-50 / Bluefy / listening acceptance remains OPEN.** No native model or feature is represented as tested on our hardware.
+
+## Evidence and coverage
+
+The native map now contains **112 explicit model identities**: NR 1, PRE 12, DST 10, AMP 32, CAB 21, EQ 5, MOD 11, DLY 10, RVB 10. There are **110 enabled native models**, two quarantined models, and a disabled SnapTone placeholder. The previous V3 profile enabled 78 models. No FXID is inferred from list position; `parameters[].slot` is the published `algId`, including non-contiguous parameters. The newly supported acoustic preamps use category `0x08`; the built-in acoustic CAB is `0x0a00003c`, with level at **slot 1**, and is not a User IR.
+
+Evidence layers are separate:
+
+- **Documented:** official model list and device behavior. Documentation is not an FXID or hardware test.
+- **Published Suite map / software verified:** explicit FXIDs, slots, raw limits/defaults, own constrained catalog, exhaustive model/boundary compiler tests and strict byte roundtrips. This is not an independent run of Valeton Suite or a physical transfer.
+- **Hardware tested:** zero. Firmware `1.1.0` is the existing guarded protocol target, not a claim of model compatibility proven on that firmware. The upstream map does not identify its Suite version. The old effect list is from firmware manual 1.0.5; routing/control rules were rechecked against the 1.1.0 manual.
+
+**B-Boost** is quarantined because the 1.0.5 manual lists Gain/Tone/VOL while the pinned Suite map provides Gain/VOL/Bass/Treble. **Yellow OD** is quarantined because that manual lists Tone while the map contains only Gain/VOL. Their published IDs/parameters remain inspectable, but enabling either fails validation. Resolve with an independently identified GP-50 Suite export and device test; do not guess the missing controls.
+
+`src/data/gp50-file-bindings.json` records 80 SnapTone and 20 User-IR **slot addresses**, parameters and the pinned source. SnapTone records in the source are named `Empty`; those addresses do not prove a factory capture's name/content or that any file is installed. No named capture is assigned to a slot by list position.
+
+Sources inspected on 2026-10-30:
+
+- Official product: https://www.valeton.net/product/gp-50/ (nine simultaneous modules, 80 captures, 20 IRs).
+- Official firmware 1.1.0 manual: https://www.valeton.net/wpfd_file/gp-50_online-manual_en_firmware-v1-1-0-pdf/ ; linked PDF https://res.diversitone.com/Uploads/wp/download/1787705999178.GP-50_Online%C2%A0Manual_EN_Firmware%20V1.1.0.pdf . SHA-256 `f305a25b359bfa60bad56aa7b199591d1d8d1b53893b1f37abd9fafb282f7cea`. Printed pp. 11–13: SnapTone excludes AMP/CAB, movable modules, footswitch limits, expression calibration. This manual does not include the old detailed effect-list appendix.
+- Official firmware 1.0.5 effect list, printed pp. 31–48: https://res.valeton.net/Uploads/wp/download/1765332901545.GP-50_Online%C2%A0Manual_EN_Firmware%20V1.0.5_251128.pdf . SHA-256 `62ee73765be68fba94241219c8e998d6763ec022993418a85a41cc932830b64d`. Only interoperability facts and our own summaries are included, not the manufacturer's PDF/text/descriptions.
+- Pinned MIT interoperability source: https://github.com/drewmerc302/valeton-gp50/blob/47b2b583bc9b2ba8936fe247ae29af790c6dc6a3/app/static/data/fxid_ring.json ; blob `79f6bb3433340c98b1c3f2cac414a51ff8787119`. Its `patch/build_ring.py` reads GP-50 `module50_data.json` and maps `algId` to the stored float slot. All 212 published native/file-address records are accounted for. Origins are factual equipment relationships, not DSP implementations. Existing MIT attribution retained.
+- Existing vendored VLTN `prst.mjs` remains unchanged. Its contiguous fixed-core constraint is retained conservatively; we do not expand routing beyond the existing codec/profile based on ambiguous wording about fixed modules.
+
+## Planning and controls
+
+The flow stays **Song / source analysis → ToneIntent → deterministic V4 → validateDraft → compile / strict decode**. Native names and original equipment families, shared-block conflicts, routing limits and disabled dependencies are supplied to the existing single AI analysis call in about 3.5 kB of context. No second completion, audio upload, new provider, secret or budget change. Provider annotations remain the only accepted research URLs. Existing research enablement and 30-day evidence caching are preserved; this release does not enable production research through environment changes.
+
+The engine prioritizes signature effects over utilities when several effects compete for PRE, DST or MOD. It reports omissions. It never adds an effect or changes a model merely to distinguish song titles. Requested fuzz survives generic distortion. Specific ENGL, Supro, Dr Z, Bad Cat and acoustic-preamp references can now use their explicit native bindings; corresponding factory cabinets are paired. Laney Supergroup/Klipp uses UK 50JP as a disclosed approximation, not an exact Laney. Rangemaster, Big Muff and other missing topologies remain disclosed approximations.
+
+The rule planner treats **DST → NS → AMP → CAB → EQ** as an indivisible ordered core and positions NR/PRE/MOD/DLY/RVB around it. PRE precedes gain. Phaser/vibe normally precede gain; chorus/tremolo and most other modulation follow gain. Delay/reverb normally follow gain and move before it only with an explicit positive placement statement in the supplied equipment evidence. Negated or later/touring statements do not trigger that move. Routing rationale is retained in the engine report. These are musical policies, not proven recording-chain facts.
+
+Gain policy distinguishes amp distortion, an overdrive boost, distortion pedals and fuzz into a cleaner amp. Multiple requested gain stages reduce amp/output control levels. Conservative per-model limits, EQ trims, feedback/mix limits and preset-volume ceiling remain in force. The engine does **not** know measured DSP headroom, actual loudness, dB mappings of normalized controls or the player's guitar/output gain. Check gain and level with real audio.
+
+The touch editor moves a module across the fixed core atomically using 44 px buttons. It shows inactive modules as well as the core. FS1 defaults to active PRE/DST; FS2 to active MOD/DLY/RVB. Assignments can be edited, with exclusive ownership and at most three modules per switch. Masks are sorted canonically before compilation. **Pedal Mode must be selected on the GP-50**; this patch does not change global modes. Full current inventory, FXIDs, parameter slots, Suite versus app limits and test status are inspectable in the editor and in the deployed `/capabilities.json`.
+
+SnapTone would disable AMP and CAB according to the 1.1.0 manual. It stays blocked because installed capture identity, hashes/content, full-rig versus amp-only semantics and dependency-safe backup/restore are not verified. User-IR likewise requires an authenticated device inventory and content identity. EXP is documented but stays blocked: calibration/controller type, target addressing and exported field semantics need an independent GP-50 fixture and physical check. No conversion, upload, global mode write or capture installation is attempted.
+
+## Compatibility and acceptance
+
+Schema-1 saved presets retain their own catalog, draft, provenance and 552 bytes. There is no destructive migration or automatic regeneration. The explicit existing compare/rebuild flow identifies V3 as an older engine and preserves its saved original. IndexedDB, Neon sync/outbox/conflicts, auth, budget ledger, backups, transfer journal, firmware/catalog/slot gates, 29 ACKs and byte readback remain in place. Unmodified V3 catalog contracts are still recognized for controlled transfer using an explicit FXID allowlist plus exact parameter comparisons, rather than accepting the old revision label alone. New catalog revision and engine/request versions partition new generation caches without erasing old reservations or stored sounds. SnapTone/User-IR/EXP gates apply to file import as before.
+
+Automated acceptance includes all native IDs/slots, all enabled model parameter boundaries, both quarantines, file-dependency rejection, 720 legal group orders and editor moves, malformed orders, switches, positive/negated routing evidence, original-equipment matching, gain policy, frozen V3 import, five requested song comparisons, and the existing full-song/72-case V3 regression gates. Build emits `evidence/preset-engine-v4-summary.json` and public `/capabilities.json`; browser coverage includes touch ordering, masks and actual downloaded bytes. Chromium/mobile-WebKit and BLE tests are software/emulator tests only. CI runs the full existing cloud/GATT journeys and verifies the exact production main SHA plus engine/capability manifest.
+
+**Still required on a real device:** verify every newly mapped model's selected identity and parameter meaning in Suite and on GP-50 1.1.0; compare level, gain, feedback, routing and footswitch behavior in Pedal Mode; confirm writes, power-cycle persistence and restore; test physical iPhone/Bluefy interruptions and audio. Use `HARDWARE-TEST.md`. Neither automated green nor upstream hardware claims release these features as physically tested by this project.

@@ -1,0 +1,399 @@
+{
+  "checkedAt": "2026-12-07T20:27:01.759264+00:00",
+  "baseCommit": "5165f27d103cd292062a7e06fd602299031b3ca1",
+  "workingTreeChanges": true,
+  "repositoryPublished": false,
+  "node": "24.12.0",
+  "npm": "11.6.2",
+  "checks": {
+    "cleanInstall": {
+      "passed": true,
+      "offlineArchiveInstall": true,
+      "lifecycleScriptsEnabledInFinalQuickstart": true
+    },
+    "typecheck": {
+      "passed": true,
+      "includedInBuild": true
+    },
+    "lint": {
+      "passed": true,
+      "includedInBuild": true
+    },
+    "unitIntegrationTests": {
+      "passed": 454,
+      "failed": 0
+    },
+    "build": {
+      "passed": true,
+      "unpackedArchiveWithoutGit": true
+    },
+    "dependencyAudit": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "secretScanning": {
+      "versions": [
+        "8.28.0",
+        "8.30.1"
+      ],
+      "historyFindingsWithReviewedConfiguration": 0,
+      "snapshotFindings": 0,
+      "positiveControlsDetectedPerVersion": 4,
+      "falsePositivesReviewed": 137
+    },
+    "sourceArchive": {
+      "regularFilesIncludingManifest": 159,
+      "neutralHeaders": true,
+      "exactWorkingTreeBytes": true,
+      "completeManifest": true,
+      "noGitRebuildByteIdentical": true,
+      "sha256": "e4b9f986de8b28b3a7abfad6e491bde2611177eff54e0ecad1ab86a14154eb76"
+    },
+    "browser": {
+      "songExport": {
+        "origin": "http://127.0.0.1:4173",
+        "engine": "tone-engine-4.0.0",
+        "results": [
+          {
+            "name": "chromium-desktop",
+            "passed": true,
+            "cases": [
+              {
+                "title": "Iris",
+                "chain": [
+                  "Match CL",
+                  "Dark Twin 2x12",
+                  "Guitar EQ 1",
+                  "Hall"
+                ],
+                "bytes": 552,
+                "roundtrip": true
+              },
+              {
+                "title": "Numb",
+                "chain": [
+                  "Gate",
+                  "Mess DualM",
+                  "Mess 4x12",
+                  "Guitar EQ 1",
+                  "Room"
+                ],
+                "bytes": 552,
+                "roundtrip": true
+              },
+              {
+                "title": "Mayonaise",
+                "chain": [
+                  "Sora Fuzz",
+                  "UK 800",
+                  "UK GRN 4x12",
+                  "Guitar EQ 1",
+                  "Room"
+                ],
+                "bytes": 552,
+                "roundtrip": true
+              }
+            ],
+            "journeys": [
+              "stale Numb Clean/Rhythm/Lead bypassed; actual bytes verified; originals/hardware backup retained; no plan request",
+              "fresh context",
+              "song/role switch",
+              "actual download/strict decode",
+              "save/reload/load",
+              "explicit regeneration comparison",
+              "V4 touch order and switch masks/download",
+              "quarantined inventory",
+              "custom song/demo provenance",
+              "production disconnected/write locked",
+              "fresh storage after reload"
+            ],
+            "viewport": {
+              "width": 1440,
+              "height": 1000
+            },
+            "physicalIphone": false,
+            "hardware": false,
+            "errors": []
+          },
+          {
+            "name": "webkit-iphone-viewport",
+            "passed": true,
+            "cases": [
+              {
+                "title": "Iris",
+                "chain": [
+                  "Match CL",
+                  "Dark Twin 2x12",
+                  "Guitar EQ 1",
+                  "Hall"
+                ],
+                "bytes": 552,
+                "roundtrip": true
+              },
+              {
+                "title": "Numb",
+                "chain": [
+                  "Gate",
+                  "Mess DualM",
+                  "Mess 4x12",
+                  "Guitar EQ 1",
+                  "Room"
+                ],
+                "bytes": 552,
+                "roundtrip": true
+              },
+              {
+                "title": "Mayonaise",
+                "chain": [
+                  "Sora Fuzz",
+                  "UK 800",
+                  "UK GRN 4x12",
+                  "Guitar EQ 1",
+                  "Room"
+                ],
+                "bytes": 552,
+                "roundtrip": true
+              }
+            ],
+            "journeys": [
+              "stale Numb Clean/Rhythm/Lead bypassed; actual bytes verified; originals/hardware backup retained; no plan request",
+              "fresh context",
+              "song/role switch",
+              "actual download/strict decode",
+              "save/reload/load",
+              "explicit regeneration comparison",
+              "V4 touch order and switch masks/download",
+              "quarantined inventory",
+              "custom song/demo provenance",
+              "production disconnected/write locked",
+              "fresh storage after reload"
+            ],
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "physicalIphone": false,
+            "hardware": false,
+            "errors": []
+          }
+        ],
+        "physicalIphoneTested": false
+      },
+      "cloud": {
+        "results": [
+          {
+            "name": "chromium-desktop",
+            "passed": true,
+            "checks": [
+              "legacy IndexedDB migration",
+              "independent authenticated device",
+              "reload",
+              "offline autosave",
+              "reconnect update",
+              "generated preset autosave (server demo)",
+              "delete on both devices",
+              "legacy backup unchanged",
+              "no overflow or JS errors"
+            ],
+            "liveNeon": false,
+            "paidModelCalls": 0
+          },
+          {
+            "name": "webkit-mobile",
+            "passed": true,
+            "checks": [
+              "legacy IndexedDB migration",
+              "independent authenticated device",
+              "reload",
+              "offline autosave",
+              "reconnect update",
+              "generated preset autosave (server demo)",
+              "delete on both devices",
+              "legacy backup unchanged",
+              "no overflow or JS errors"
+            ],
+            "liveNeon": false,
+            "paidModelCalls": 0
+          }
+        ],
+        "liveNeon": false,
+        "physicalDevices": false
+      },
+      "ble": {
+        "origin": "http://127.0.0.1:4177",
+        "results": [
+          {
+            "name": "chromium-gatt",
+            "passed": true,
+            "legacyWrite": false,
+            "physicalHardware": false,
+            "physicalBluefy": false,
+            "checks": [
+              "disconnected default",
+              "GP-50 bare EOX/212-byte notification handshake",
+              "3500ms timeout and diagnosis download",
+              "user gesture",
+              "read real-protocol slot names",
+              "normal productive mode without experiment toggle",
+              "explicit disconnect and reconnect",
+              "cancel without write",
+              "confirmed backup/29 ACK/readback",
+              "cold emulator recovery",
+              "unknown firmware locked",
+              "missing ACK quarantined",
+              "in-flight write pagehide/recovery",
+              "idle pagehide disconnect",
+              "mobile overflow",
+              "one-summary bulk approval, sequential two-slot batch, overflow rejection and second batch"
+            ]
+          },
+          {
+            "name": "webkit-iphone-legacy-gatt",
+            "passed": true,
+            "legacyWrite": true,
+            "physicalHardware": false,
+            "physicalBluefy": false,
+            "checks": [
+              "disconnected default",
+              "GP-50 bare EOX/212-byte notification handshake",
+              "3500ms timeout and diagnosis download",
+              "user gesture",
+              "read real-protocol slot names",
+              "normal productive mode without experiment toggle",
+              "explicit disconnect and reconnect",
+              "cancel without write",
+              "confirmed backup/29 ACK/readback",
+              "cold emulator recovery",
+              "unknown firmware locked",
+              "missing ACK quarantined",
+              "in-flight write pagehide/recovery",
+              "idle pagehide disconnect",
+              "mobile overflow",
+              "one-summary bulk approval, sequential two-slot batch, overflow rejection and second batch"
+            ]
+          }
+        ],
+        "physicalHardwareTested": false,
+        "bluefyHardwareAcceptance": "OPEN"
+      },
+      "collection": [
+        {
+          "name": "iphone-375",
+          "passed": true,
+          "grouping": true,
+          "scrollRestoration": true,
+          "folderReload": true,
+          "physicalIphone": false
+        },
+        {
+          "name": "iphone-390",
+          "passed": true,
+          "grouping": true,
+          "scrollRestoration": true,
+          "folderReload": true,
+          "physicalIphone": false
+        },
+        {
+          "name": "iphone-430",
+          "passed": true,
+          "grouping": true,
+          "scrollRestoration": true,
+          "folderReload": true,
+          "physicalIphone": false
+        },
+        {
+          "name": "tablet",
+          "passed": true,
+          "grouping": true,
+          "scrollRestoration": true,
+          "folderReload": true,
+          "physicalIphone": false
+        },
+        {
+          "name": "desktop",
+          "passed": true,
+          "grouping": true,
+          "scrollRestoration": true,
+          "folderReload": true,
+          "physicalIphone": false
+        }
+      ],
+      "bulk": {
+        "physicalHardwareTested": false,
+        "results": [
+          {
+            "engine": "mobile-webkit",
+            "legacyWrite": true,
+            "count": 2,
+            "start": 0,
+            "failAt": 0,
+            "passed": true,
+            "writeStarts": 2,
+            "frames": 58,
+            "commits": 2,
+            "delayedAckMs": 750,
+            "physicalHardware": false,
+            "physicalBluefy": false
+          },
+          {
+            "engine": "mobile-webkit",
+            "legacyWrite": true,
+            "count": 5,
+            "start": 50,
+            "failAt": 0,
+            "passed": true,
+            "writeStarts": 5,
+            "frames": 145,
+            "commits": 5,
+            "delayedAckMs": 750,
+            "physicalHardware": false,
+            "physicalBluefy": false
+          },
+          {
+            "engine": "mobile-webkit",
+            "legacyWrite": true,
+            "count": 10,
+            "start": 90,
+            "failAt": 0,
+            "passed": true,
+            "writeStarts": 10,
+            "frames": 290,
+            "commits": 10,
+            "delayedAckMs": 750,
+            "physicalHardware": false,
+            "physicalBluefy": false
+          },
+          {
+            "engine": "mobile-webkit",
+            "legacyWrite": true,
+            "count": 5,
+            "start": 0,
+            "failAt": 3,
+            "passed": true,
+            "writeStarts": 3,
+            "frames": 69,
+            "commits": 2,
+            "delayedAckMs": 750,
+            "physicalHardware": false,
+            "physicalBluefy": false
+          }
+        ]
+      }
+    }
+  },
+  "physicalHardwareTested": false,
+  "paidProviderCalls": 0,
+  "productionDataModified": false,
+  "externalGates": [
+    "Review personal commit email and historical local paths",
+    "Review 48 remote artifact contents and remaining historical Actions logs",
+    "Verify branch protection and private vulnerability reporting",
+    "Run fresh CI on eventual publication commit",
+    "Publish alpha only after explicit visibility decision"
+  ],
+  "hardwareGate": "GP-50/iPhone/Bluefy write/readback/reboot/restore/listening acceptance remains open"
+}

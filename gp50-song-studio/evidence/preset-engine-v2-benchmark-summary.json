@@ -1,0 +1,589 @@
+{
+  "version": 1,
+  "sourceCommit": "c21060c3f14e8d96b0fcbf1793ac6bbf22fe2ecb",
+  "ciRun": "https://github.com/SilasBr7/gp50-tone-studio-audit/actions/runs/40868180774",
+  "type": "offline-semantic-results",
+  "songs": 20,
+  "parts": 26,
+  "roundtrips": 26,
+  "hardwareTests": 0,
+  "listeningTests": 0,
+  "paidCalls": 0,
+  "rows": [
+    {
+      "song": "My Own Prison",
+      "role": "rhythm",
+      "origin": "authored-test-hypothesis",
+      "target": [
+        "Mess DualV",
+        "Mess 4x12"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil."
+      ]
+    },
+    {
+      "song": "My Own Prison",
+      "role": "lead",
+      "origin": "authored-test-hypothesis",
+      "target": [
+        "Tweedy",
+        "Dark Twin 2x12",
+        "Jet"
+      ],
+      "chain": [
+        "tweed",
+        "small-cab",
+        "eq"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Charakteristischer Effekt nicht exportierbar: flanger"
+      ]
+    },
+    {
+      "song": "Numb",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Mess DualM",
+        "Mess 4x12",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Mayonaise",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "UK 800",
+        "UK GRN 4x12",
+        "Sora Fuzz",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "tweed",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Echter Fuzz (Big Muff ist zudem nicht Fuzz Face): keine freigegebene ID; RAT nur grobe Verzerrungsalternative.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Mayonaise",
+      "role": "clean",
+      "origin": "licensed-dataset",
+      "target": [
+        "UK 45",
+        "Dark Twin 2x12",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": []
+    },
+    {
+      "song": "Master of Puppets",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Mess DualM",
+        "Mess 4x12",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Master of Puppets",
+      "role": "lead",
+      "origin": "licensed-dataset",
+      "target": [
+        "Mess DualM",
+        "Mess 4x12",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Come As You Are",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Dark Twin",
+        "Dark Twin 2x12",
+        "A-Chorus",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "chorus",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": []
+    },
+    {
+      "song": "Smells Like Teen Spirit",
+      "role": "clean",
+      "origin": "licensed-dataset",
+      "target": [
+        "L-Star CL",
+        "Dark Twin 2x12",
+        "A-Chorus",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "chorus",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": []
+    },
+    {
+      "song": "Smells Like Teen Spirit",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Mess DualV",
+        "Mess 4x12",
+        "Darktale"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil."
+      ]
+    },
+    {
+      "song": "Where the Streets Have No Name",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Foxy 30N",
+        "Foxy 2x12",
+        "Pure",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "delay",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": []
+    },
+    {
+      "song": "Comfortably Numb",
+      "role": "lead",
+      "origin": "licensed-dataset",
+      "target": [
+        "Match CL",
+        "Dark Twin 2x12",
+        "Sora Fuzz",
+        "Jet",
+        "V-Roto",
+        "Pure",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "tweed",
+        "double-cab",
+        "eq",
+        "delay",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Echter Fuzz (Big Muff ist zudem nicht Fuzz Face): keine freigegebene ID; RAT nur grobe Verzerrungsalternative.",
+        "Charakteristischer Effekt nicht exportierbar: flanger",
+        "Charakteristischer Effekt nicht exportierbar: rotary",
+        "Mehrere Modulationen beanspruchen denselben MOD-Block.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Sweet Child O' Mine",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "UK 800",
+        "UK GRN 4x12",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Sweet Child O' Mine",
+      "role": "lead",
+      "origin": "licensed-dataset",
+      "target": [
+        "UK 800",
+        "UK GRN 4x12",
+        "C-Wah",
+        "Pure",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq",
+        "delay",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Charakteristischer Effekt nicht exportierbar: wah",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Under the Bridge",
+      "role": "clean",
+      "origin": "licensed-dataset",
+      "target": [
+        "UK 45",
+        "Dark Twin 2x12",
+        "COMP",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Charakteristischer Effekt nicht exportierbar: compressor"
+      ]
+    },
+    {
+      "song": "My Own Summer (Shove It)",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Mess DualM",
+        "Mess 4x12"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil."
+      ]
+    },
+    {
+      "song": "Creep",
+      "role": "clean",
+      "origin": "licensed-dataset",
+      "target": [
+        "L-Star CL",
+        "Dark Twin 2x12",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": []
+    },
+    {
+      "song": "Creep",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Mess DualV",
+        "Mess 4x12",
+        "Darktale",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "twin",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Pride and Joy",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Tweedy",
+        "Dark Twin 2x12",
+        "Room"
+      ],
+      "chain": [
+        "tweed",
+        "small-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Folsom Prison Blues",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Dark Twin",
+        "Dark Twin 2x12",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": []
+    },
+    {
+      "song": "Back in Black",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "UK 800",
+        "Dark Twin 2x12",
+        "Room"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Only Shallow",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Tweedy",
+        "Dark Twin 2x12",
+        "Darktale",
+        "Bias Trem",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "tweed",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "High-Gain-Amp nicht im Fixture-Profil: Twin/RAT ist nur grobe Annäherung.",
+        "Charakteristischer Effekt nicht exportierbar: tremolo",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Le Freak",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Dark Twin",
+        "Dark Twin 2x12",
+        "Hall"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "hall"
+      ],
+      "roundtrip": true,
+      "unsupported": []
+    },
+    {
+      "song": "Blitzkrieg Bop",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "UK 800",
+        "Dark Twin 2x12",
+        "Room"
+      ],
+      "chain": [
+        "twin",
+        "double-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Your Hand in Mine",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Tweedy",
+        "Dark Twin 2x12",
+        "Room"
+      ],
+      "chain": [
+        "tweed",
+        "small-cab",
+        "eq",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    },
+    {
+      "song": "Plug In Baby",
+      "role": "rhythm",
+      "origin": "licensed-dataset",
+      "target": [
+        "Dizz VH",
+        "Dizz 4x12",
+        "Darktale",
+        "Sora Fuzz",
+        "Pure",
+        "Room"
+      ],
+      "chain": [
+        "gate",
+        "black-tail",
+        "tweed",
+        "double-cab",
+        "eq",
+        "delay",
+        "studio"
+      ],
+      "roundtrip": true,
+      "unsupported": [
+        "Echter Fuzz (Big Muff ist zudem nicht Fuzz Face): keine freigegebene ID; RAT nur grobe Verzerrungsalternative.",
+        "Kein als 4x12 identifiziertes Cabinet im freigegebenen Fixture-Profil.",
+        "Halltyp room nur durch Legacy-Fixture approximiert."
+      ]
+    }
+  ]
+}

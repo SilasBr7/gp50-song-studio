@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible problem (do not include secrets or security vulnerabilities).
+body:
+  - type: markdown
+    attributes:
+      value: For security vulnerabilities, use this repository's Security tab and private vulnerability reporting if enabled. If unavailable, open an issue asking for a private contact without disclosing details.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened and how can we reproduce it?
+      description: Include expected and actual behavior and relevant logs without secrets.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version or commit
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: GP-50 firmware version and device (if applicable)
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version, operating system and version
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS/iPadOS version and browser (if applicable)

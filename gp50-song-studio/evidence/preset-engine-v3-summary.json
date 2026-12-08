@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "engine": "tone-engine-3.0.0",
+    "baselineCommit": "faf033b66ebcc84bf1cfe7a6a2782d7640758603",
+    "songs": 36,
+    "cases": 72,
+    "datasetCases": 68,
+    "hypothesisCases": 4,
+    "referenceParts": 41,
+    "alternatives": 31,
+    "roundtrips": 72,
+    "exportableModels": 78,
+    "uniqueSonicRecipes": 72,
+    "beforeUniqueSonicRecipes": 71,
+    "unchangedSonicRecipes": 0,
+    "originalSuspiciousGroups": 6,
+    "currentOriginalBenchmarkGroups": 0,
+    "nearPairs": 53,
+    "silentOppositions": 0,
+    "hardwareTests": 0,
+    "listeningTests": 0,
+    "liveAiCalls": 0,
+    "liveAiCostUsd": 0
+  },
+  "gate": true,
+  "scope": "Software semantics and published mapping only. Reference uncertainty is retained. No measured sound similarity or hardware approval.",
+  "originalGroupAudit": [
+    {
+      "before": {
+        "chain": "NR:gate|DST:black-tail|AMP:twin|CAB:double-cab|EQ:eq",
+        "songs": [
+          "Creed / My Own Prison / rhythm",
+          "Nirvana / Smells Like Teen Spirit / rhythm",
+          "Deftones / My Own Summer (Shove It) / rhythm"
+        ],
+        "targetCount": 2,
+        "reason": "Gleiches Modellgerüst trotz verschiedener Klangziele: Fixture-Beschränkung oder Auswahl prüfen. Keine künstliche Vielfalt erzwingen."
+      },
+      "after": [
+        {
+          "label": "Creed / My Own Prison / rhythm",
+          "chain": [
+            "NR:27",
+            "AMP:117440616",
+            "CAB:167772196",
+            "EQ:16777269"
+          ],
+          "limits": [
+            "Keine überprüfbare Songquelle: musikalische Hypothese, keine Studio-Rekonstruktion."
+          ]
+        },
+        {
+          "label": "Nirvana / Smells Like Teen Spirit / rhythm",
+          "chain": [
+            "NR:27",
+            "DST:50331690",
+            "AMP:117440616",
+            "CAB:167772196",
+            "EQ:16777269"
+          ],
+          "limits": [
+            "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."
+          ]
+        },
+        {
+          "label": "Deftones / My Own Summer (Shove It) / rhythm",
+          "chain": [
+            "NR:27",
+            "AMP:117440617",
+            "CAB:167772196",
+            "EQ:16777269"
+          ],
+          "limits": []
+        }
+      ],
+      "newChains": 3,
+      "disposition": "Expanded algorithms; remaining specific approximations explicitly reported"
+    },
+    {
+      "before": {
+        "chain": "NR:gate|DST:black-tail|AMP:twin|CAB:double-cab|EQ:eq|RVB:studio",
+        "songs": [
+          "Linkin Park / Numb / rhythm",
+          "Metallica / Master of Puppets / rhythm",
+          "Metallica / Master of Puppets / lead",
+          "Guns N' Roses / Sweet Child O' Mine / rhythm",
+          "Radiohead / Creep / rhythm"
+        ],
+        "targetCount": 3,
+        "reason": "Gleiches Modellgerüst trotz verschiedener Klangziele: Fixture-Beschränkung oder Auswahl prüfen. Keine künstliche Vielfalt erzwingen."
+      },
+      "after": [
+        {
+          "label": "Linkin Park / Numb / rhythm",
+          "chain": [
+            "NR:27",
+            "AMP:117440617",
+            "CAB:167772196",
+            "EQ:16777269",
+            "RVB:201326592"
+          ],
+          "limits": []
+        },
+        {
+          "label": "Metallica / Master of Puppets / rhythm",
+          "chain": [
+            "NR:27",
+            "AMP:117440617",
+            "CAB:167772196",
+            "EQ:16777269",
+            "RVB:201326592"
+          ],
+          "limits": [
+            "AMP Gain: Ziel 90 auf dokumentierten Teilbereich 0–85 begrenzt.",
+            "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."
+          ]
+        },
+        {
+          "label": "Metallica / Master of Puppets / lead",
+          "chain": [
+            "NR:27",
+            "PRE:83886088",
+            "AMP:117440565",
+            "CAB:167772194",
+            "EQ:16777269",
+            "RVB:201326592"
+          ],
+          "limits": [
+            "Wah: feste Position/Auto-Filter ist keine aufgezeichnete Pedalbewegung; EXP im sicheren Exportprofil gesperrt."
+          ]
+        },
+        {
+          "label": "Guns N' Roses / Sweet Child O' Mine / rhythm",
+          "chain": [
+            "NR:27",
+            "AMP:117440559",
+            "CAB:167772194",
+            "EQ:16777269",
+            "RVB:201326592"
+          ],
+          "limits": []
+        },
+        {
+          "label": "Radiohead / Creep / rhythm",
+          "chain": [
+            "NR:27",
+            "DST:50331691",
+            "AMP:117440616",
+            "CAB:167772196",
+            "EQ:16777269",
+            "RVB:201326592"
+          ],
+          "limits": []
+        }
+      ],
+      "newChains": 4,
+      "disposition": "Expanded algorithms; remaining specific approximations explicitly reported"
+    },
+    {
+      "before": {
+        "chain": "NR:gate|DST:black-tail|AMP:tweed|CAB:double-cab|EQ:eq|RVB:studio",
+        "songs": [
+          "The Smashing Pumpkins / Mayonaise / rhythm",
+          "My Bloody Valentine / Only Shallow / rhythm"
+        ],
+        "targetCount": 2,
+        "reason": "Gleiches Modellgerüst trotz verschiedener Klangziele: Fixture-Beschränkung oder Auswahl prüfen. Keine künstliche Vielfalt erzwingen."
+      },
+      "after": [
+        {
+          "label": "The Smashing Pumpkins / Mayonaise / rhythm",
+          "chain": [
+            "DST:50331682",
+            "AMP:117440565",
+            "CAB:167772194",
+            "EQ:16777269",
+            "RVB:201326592"
+          ],
+          "limits": [
+            "Big Muff wird durch Fuzz-Face-Familie angenähert: andere Fuzz-Topologie, kein identischer Muff-Sound. SnapTone mit belegtem Capture wäre genauer."
+          ]
+        },
+        {
+          "label": "My Bloody Valentine / Only Shallow / rhythm",
+          "chain": [
+            "NR:27",
+            "DST:50331691",
+            "AMP:117440513",
+            "CAB:167772178",
+            "EQ:16777269",
+            "MOD:67108904",
+            "RVB:201326592"
+          ],
+          "limits": []
+        }
+      ],
+      "newChains": 2,
+      "disposition": "Expanded algorithms; remaining specific approximations explicitly reported"
+    },
+    {
+      "before": {
+        "chain": "AMP:twin|CAB:double-cab|EQ:eq|RVB:hall",
+        "songs": [
+          "The Smashing Pumpkins / Mayonaise / clean",
+          "Red Hot Chili Peppers / Under the Bridge / clean",
+          "Radiohead / Creep / clean",
+          "Johnny Cash / Folsom Prison Blues / rhythm",
+          "Chic / Le Freak / rhythm"
+        ],
+        "targetCount": 4,
+        "reason": "Gleiches Modellgerüst trotz verschiedener Klangziele: Fixture-Beschränkung oder Auswahl prüfen. Keine künstliche Vielfalt erzwingen."
+      },
+      "after": [
+        {
+          "label": "The Smashing Pumpkins / Mayonaise / clean",
+          "chain": [
+            "AMP:117440554",
+            "CAB:167772178",
+            "EQ:16777269",
+            "RVB:201326593"
+          ],
+          "limits": []
+        },
+        {
+          "label": "Red Hot Chili Peppers / Under the Bridge / clean",
+          "chain": [
+            "PRE:0",
+            "AMP:117440554",
+            "CAB:167772178",
+            "EQ:16777269",
+            "RVB:201326593"
+          ],
+          "limits": []
+        },
+        {
+          "label": "Radiohead / Creep / clean",
+          "chain": [
+            "AMP:117440537",
+            "CAB:167772178",
+            "EQ:16777269",
+            "RVB:201326593"
+          ],
+          "limits": []
+        },
+        {
+          "label": "Johnny Cash / Folsom Prison Blues / rhythm",
+          "chain": [
+            "AMP:117440516",
+            "CAB:167772178",
+            "EQ:16777269",
+            "RVB:201326593"
+          ],
+          "limits": []
+        },
+        {
+          "label": "Chic / Le Freak / rhythm",
+          "chain": [
+            "AMP:117440516",
+            "CAB:167772178",
+            "EQ:16777269",
+            "RVB:201326593"
+          ],
+          "limits": []
+        }
+      ],
+      "newChains": 4,
+      "disposition": "Expanded algorithms; no V2 fixture collapse"
+    },
+    {
+      "before": {
+        "chain": "AMP:twin|CAB:double-cab|EQ:eq|MOD:chorus|RVB:hall",
+        "songs": [
+          "Nirvana / Come As You Are / rhythm",
+          "Nirvana / Smells Like Teen Spirit / clean"
+        ],
+        "targetCount": 2,
+        "reason": "Gleiches Modellgerüst trotz verschiedener Klangziele: Fixture-Beschränkung oder Auswahl prüfen. Keine künstliche Vielfalt erzwingen."
+      },
+      "after": [
+        {
+          "label": "Nirvana / Come As You Are / rhythm",
+          "chain": [
+            "AMP:117440515",
+            "CAB:167772178",
+            "EQ:16777269",
+            "MOD:67108864",
+            "RVB:201326593"
+          ],
+          "limits": []
+        },
+        {
+          "label": "Nirvana / Smells Like Teen Spirit / clean",
+          "chain": [
+            "AMP:117440537",
+            "CAB:167772196",
+            "EQ:16777269",
+            "MOD:67108864",
+            "RVB:201326593"
+          ],
+          "limits": [
+            "Mesa-Mark-/Studio-Preamp-Ziel wird nur durch eine andere Mesa-Familie angenähert; Rectifier/Lone Star sind kein identischer Amp."
+          ]
+        }
+      ],
+      "newChains": 2,
+      "disposition": "Expanded algorithms; remaining specific approximations explicitly reported"
+    },
+    {
+      "before": {
+        "chain": "NR:gate|DST:black-tail|AMP:tweed|CAB:double-cab|EQ:eq|DLY:delay|RVB:studio",
+        "songs": [
+          "Pink Floyd / Comfortably Numb / lead",
+          "Muse / Plug In Baby / rhythm"
+        ],
+        "targetCount": 2,
+        "reason": "Gleiches Modellgerüst trotz verschiedener Klangziele: Fixture-Beschränkung oder Auswahl prüfen. Keine künstliche Vielfalt erzwingen."
+      },
+      "after": [
+        {
+          "label": "Pink Floyd / Comfortably Numb / lead",
+          "chain": [
+            "DST:50331682",
+            "AMP:117440533",
+            "CAB:167772178",
+            "EQ:16777269",
+            "MOD:67108881",
+            "DLY:184549376",
+            "RVB:201326592"
+          ],
+          "limits": [
+            "Blockkonflikt MOD: V-Roto kann nicht zusätzlich aktiv sein."
+          ]
+        },
+        {
+          "label": "Muse / Plug In Baby / rhythm",
+          "chain": [
+            "DST:50331682",
+            "AMP:117440551",
+            "CAB:167772194",
+            "EQ:16777269",
+            "DLY:184549376",
+            "RVB:201326592"
+          ],
+          "limits": [
+            "Fuzz Factory: Sora Fuzz/Fuzz Face bildet Gate, Oszillation und variable Schaltung nicht vollständig ab."
+          ]
+        }
+      ],
+      "newChains": 2,
+      "disposition": "Expanded algorithms; remaining specific approximations explicitly reported"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+
+> vltn-tone-studio@0.8.1 build
+> electron-vite build
+
+vite v7.3.7 building ssr environment for production...
+transforming...
+✓ 34 modules transformed.
+rendering chunks...
+out/main/index.js  123.24 kB
+✓ built in 295ms
+vite v7.3.7 building ssr environment for production...
+transforming...
+✓ 13 modules transformed.
+rendering chunks...
+out/preload/index.mjs  6.64 kB
+✓ built in 28ms
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 2435 modules transformed.
+rendering chunks...
+../../out/renderer/index.html                                                             0.42 kB
+../../out/renderer/assets/oswald-vietnamese-700-normal-_DkZZ6ID.woff2                     4.19 kB
+../../out/renderer/assets/josefin-sans-vietnamese-700-normal-Bf6tRy0O.woff2               4.28 kB
+../../out/renderer/assets/russo-one-latin-ext-400-normal-CezFp_e4.woff2                   4.34 kB
+../../out/renderer/assets/archivo-narrow-vietnamese-700-normal-VsvP8OcS.woff2             4.36 kB
+../../out/renderer/assets/russo-one-cyrillic-400-normal-BXZIn0h3.woff2                    4.49 kB
+../../out/renderer/assets/rye-latin-ext-400-normal-JdoikPsj.woff                          5.43 kB
+../../out/renderer/assets/oswald-vietnamese-700-normal-BxFoeH7J.woff                      5.86 kB
+../../out/renderer/assets/josefin-sans-vietnamese-700-normal-D0Hgujik.woff                5.89 kB
+../../out/renderer/assets/russo-one-latin-ext-400-normal-BssN3Pxm.woff                    5.92 kB
+../../out/renderer/assets/playfair-display-vietnamese-800-italic-CHjcmHk7.woff2           5.99 kB
+../../out/renderer/assets/archivo-narrow-vietnamese-700-normal-CB0yIOvF.woff              6.12 kB
+../../out/renderer/assets/cormorant-garamond-vietnamese-700-italic-Bevo937Z.woff2         6.16 kB
+../../out/renderer/assets/russo-one-cyrillic-400-normal-rRbrNFRA.woff                     6.29 kB
+../../out/renderer/assets/orbitron-latin-700-normal-4jsRXGGJ.woff2                        6.53 kB
+../../out/renderer/assets/oswald-cyrillic-700-normal-BO0IwMyy.woff2                       6.75 kB
+../../out/renderer/assets/anton-vietnamese-400-normal-2FfR1wHA.woff                       6.82 kB
+../../out/renderer/assets/lobster-vietnamese-400-normal-CQxa60ei.woff                     6.83 kB
+../../out/renderer/assets/black-ops-one-vietnamese-400-normal-zxIl8_id.woff               6.85 kB
+../../out/renderer/assets/russo-one-latin-400-normal-BfOuQF9V.woff2                       7.34 kB
+../../out/renderer/assets/playfair-display-vietnamese-800-italic-XeK2dGL3.woff            7.50 kB
+../../out/renderer/assets/bebas-neue-latin-ext-400-normal-HFKRJXnW.woff                   7.52 kB
+../../out/renderer/assets/a1kernel-DmIyk8zV.wasm                                          7.55 kB
+../../out/renderer/assets/oswald-cyrillic-ext-700-normal-CtkJES1U.woff2                   7.96 kB
+../../out/renderer/assets/cinzel-latin-ext-800-normal-BVA5zD9y.woff2                      8.34 kB
+../../out/renderer/assets/black-ops-one-vietnamese-400-normal-C73XRxqP.woff2              8.34 kB
+../../out/renderer/assets/oswald-cyrillic-700-normal-DxuP1Pb9.woff                        8.54 kB
+../../out/renderer/assets/anton-vietnamese-400-normal-CkBxLiRJ.woff2                      8.68 kB
+../../out/renderer/assets/cormorant-garamond-vietnamese-700-italic-Bmaj8Mug.woff          8.90 kB
+../../out/renderer/assets/pacifico-vietnamese-400-normal-CLnUcRoK.woff                    8.92 kB
+../../out/renderer/assets/bebas-neue-latin-ext-400-normal-DWiEslNC.woff2                  8.93 kB
+../../out/renderer/assets/rye-latin-ext-400-normal-DyMtpZmi.woff2                         8.94 kB
+../../out/renderer/assets/orbitron-latin-700-normal-DmYOh-W9.woff                         8.97 kB
+../../out/renderer/assets/a2kernel-BQf4Jg67.wasm                                          9.38 kB
+../../out/renderer/assets/josefin-sans-latin-ext-700-normal-CrzN3gB5.woff2                9.50 kB
+../../out/renderer/assets/lobster-cyrillic-ext-400-normal-CTC7nHHC.woff                   9.59 kB
+../../out/renderer/assets/righteous-latin-ext-400-normal-rbdiPHGJ.woff2                   9.70 kB
+../../out/renderer/assets/cinzel-latin-ext-800-normal-gMcvnDsD.woff                       9.84 kB
+../../out/renderer/assets/russo-one-latin-400-normal-CosRecV9.woff                       10.13 kB
+../../out/renderer/assets/oswald-cyrillic-ext-700-normal-VKAui8kQ.woff                   10.49 kB
+../../out/renderer/assets/archivo-narrow-latin-ext-700-normal-DCLoHMFv.woff2             10.85 kB
+../../out/renderer/assets/yellowtail-latin-ext-400-normal-sEGoB7yK.woff2                 11.10 kB
+../../out/renderer/assets/bebas-neue-latin-400-normal-Bi-ndsyu.woff                      11.18 kB
+../../out/renderer/assets/pacifico-vietnamese-400-normal-CNs27uJ4.woff2                  11.33 kB
+../../out/renderer/assets/racing-sans-one-latin-ext-400-normal-CLrB34Qv.woff             11.56 kB
+../../out/renderer/assets/righteous-latin-ext-400-normal-EtPo6WgU.woff                   11.74 kB
+../../out/renderer/assets/archivo-narrow-latin-700-normal-DtADLsoy.woff2                 11.78 kB
+../../out/renderer/assets/oswald-latin-ext-700-normal-BKErdSR5.woff2                     11.98 kB
+../../out/renderer/assets/josefin-sans-latin-700-normal-dFmzeJn3.woff2                   12.07 kB
+../../out/renderer/assets/cormorant-garamond-cyrillic-700-italic-Cdx03uAH.woff2          12.49 kB
+../../out/renderer/assets/oswald-latin-700-normal-vy6hmKSr.woff2                         12.67 kB
+../../out/renderer/assets/righteous-latin-400-normal-DIzXvQUm.woff2                      12.76 kB
+../../out/renderer/assets/josefin-sans-latin-ext-700-normal-Cl1GrozZ.woff                13.11 kB
+../../out/renderer/assets/playfair-display-cyrillic-800-italic-ClabkOPG.woff2            13.51 kB
+../../out/renderer/assets/bebas-neue-latin-400-normal-9mHNbWWO.woff2                     13.77 kB
+../../out/renderer/assets/lobster-vietnamese-400-normal-t7FFQ-Nt.woff2                   13.89 kB
+../../out/renderer/assets/yellowtail-latin-ext-400-normal-BmJ29hGN.woff                  14.08 kB
+../../out/renderer/assets/playfair-display-latin-ext-800-italic-Bv3HPHND.woff2           14.12 kB
+../../out/renderer/assets/cormorant-garamond-cyrillic-ext-700-italic-NsDH2uls.woff2      14.37 kB
+../../out/renderer/assets/lobster-cyrillic-ext-400-normal-CAda7jDo.woff2                 14.40 kB
+../../out/renderer/assets/archivo-narrow-latin-ext-700-normal-C4q0W15T.woff              14.77 kB
+../../out/renderer/assets/archivo-narrow-latin-700-normal-DxmyBkwC.woff                  15.20 kB
+../../out/renderer/assets/cinzel-latin-800-normal-CwkMVn6z.woff2                         15.26 kB
+../../out/renderer/assets/inter-vietnamese-opsz-normal-Ci9T9ieq.woff2                    15.27 kB
+../../out/renderer/assets/cormorant-garamond-cyrillic-700-italic-CFMfdyIu.woff           15.60 kB
+../../out/renderer/assets/righteous-latin-400-normal-CRvo487o.woff                       15.63 kB
+../../out/renderer/assets/anton-latin-400-normal-AUNGEG_V.woff                           15.63 kB
+../../out/renderer/assets/racing-sans-one-latin-ext-400-normal-xoo4VeR6.woff2            15.64 kB
+../../out/renderer/assets/josefin-sans-latin-700-normal-DDiyraUl.woff                    15.72 kB
+../../out/renderer/assets/oswald-latin-700-normal-UmC9Ev9x.woff                          16.08 kB
+../../out/renderer/assets/playfair-display-cyrillic-800-italic-DaOd-Tlw.woff             16.10 kB
+../../out/renderer/assets/oswald-latin-ext-700-normal-CJSSDThd.woff                      16.13 kB
+../../out/renderer/assets/pacifico-cyrillic-400-normal-BtlfDWif.woff                     17.09 kB
+../../out/renderer/assets/lobster-latin-ext-400-normal-DjkE4ffB.woff                     17.22 kB
+../../out/renderer/assets/inter-greek-ext-opsz-normal-BmPQvyvo.woff2                     17.38 kB
+../../out/renderer/assets/cinzel-latin-800-normal-69OYDlL6.woff                          17.54 kB
+../../out/renderer/assets/playfair-display-latin-ext-800-italic-Cpd8DUPn.woff            17.88 kB
+../../out/renderer/assets/ov-brush-CEcchp2Q.webp                                         18.07 kB
+../../out/renderer/assets/racing-sans-one-latin-400-normal-CSnAzumI.woff                 18.08 kB
+../../out/renderer/assets/yellowtail-latin-400-normal-BfFX3xIh.woff2                     18.31 kB
+../../out/renderer/assets/anton-latin-400-normal-Byf51wtH.woff2                          18.61 kB
+../../out/renderer/assets/cormorant-garamond-cyrillic-ext-700-italic-2UQlV184.woff       18.62 kB
+../../out/renderer/assets/nam-worklet-DDQvECqv.js                                        18.74 kB
+../../out/renderer/assets/cormorant-garamond-latin-ext-700-italic-BjnJtIVJ.woff2         19.24 kB
+../../out/renderer/assets/pacifico-cyrillic-ext-400-normal-BH1b5rOk.woff                 20.86 kB
+../../out/renderer/assets/stems-Bru4_TOK.webp                                            21.22 kB
+../../out/renderer/assets/worker-BcG4I_Eg.js                                             21.64 kB
+../../out/renderer/assets/racing-sans-one-latin-400-normal-BryReCGz.woff2                21.80 kB
+../../out/renderer/assets/lobster-latin-400-normal-Cc8ENR_t.woff                         21.86 kB
+../../out/renderer/assets/stage-ClIoqrBi.webp                                            22.01 kB
+../../out/renderer/assets/ov-grain-noir-DPo3B0HM.webp                                    22.11 kB
+../../out/renderer/assets/yellowtail-latin-400-normal-qKkxeRph.woff                      22.38 kB
+../../out/renderer/assets/cormorant-garamond-latin-700-italic-1ifP4r4a.woff2             22.40 kB
+../../out/renderer/assets/black-ops-one-latin-ext-400-normal-qz3wlKjE.woff               22.49 kB
+../../out/renderer/assets/pacifico-cyrillic-400-normal-DS5_g9Hw.woff2                    22.89 kB
+../../out/renderer/assets/lobster-cyrillic-400-normal-C0k4M1Yq.woff                      22.96 kB
+../../out/renderer/assets/playfair-display-latin-800-italic-PVABM-JB.woff2               23.09 kB
+../../out/renderer/assets/ov-quilt-DMFk68lg.webp                                         23.92 kB
+../../out/renderer/assets/black-ops-one-latin-ext-400-normal-CMPv-r5W.woff2              24.08 kB
+../../out/renderer/assets/ov-grain-matte-B_Zk0QGe.webp                                   24.08 kB
+../../out/renderer/assets/ort-wasm-simd-threaded-qyIweqWS.mjs                            24.38 kB
+../../out/renderer/assets/pacifico-latin-ext-400-normal-nyRvH6_c.woff                    25.63 kB
+../../out/renderer/assets/pacifico-latin-400-normal-DArfF-vd.woff                        27.10 kB
+../../out/renderer/assets/cormorant-garamond-latin-ext-700-italic-BzNLSFOF.woff          27.60 kB
+../../out/renderer/assets/lobster-latin-ext-400-normal-CBN1Kyd4.woff2                    27.91 kB
+../../out/renderer/assets/anton-latin-ext-400-normal-BMODBQc6.woff                       28.07 kB
+../../out/renderer/assets/playfair-display-latin-800-italic-DZrJsAKa.woff                28.21 kB
+../../out/renderer/assets/rye-latin-400-normal-CPBiwIfN.woff                             28.72 kB
+../../out/renderer/assets/pacifico-cyrillic-ext-400-normal-BuyJL26e.woff2                28.83 kB
+../../out/renderer/assets/inter-cyrillic-opsz-normal-BFQXbQ-f.woff2                      29.64 kB
+../../out/renderer/assets/black-ops-one-latin-400-normal-DmcO2QRk.woff                   30.15 kB
+../../out/renderer/assets/inter-greek-opsz-normal-BM0NlUE_.woff2                         30.20 kB
+../../out/renderer/assets/pacifico-latin-ext-400-normal-Ba3kv-va.woff2                   31.08 kB
+../../out/renderer/assets/anton-latin-ext-400-normal-SyiqE2Jt.woff2                      31.36 kB
+../../out/renderer/assets/cormorant-garamond-latin-700-italic-Bzi8PaWU.woff              31.40 kB
+../../out/renderer/assets/black-ops-one-latin-400-normal-CYRH0z_U.woff2                  31.41 kB
+../../out/renderer/assets/pacifico-latin-400-normal-7HIToT7q.woff2                       32.28 kB
+../../out/renderer/assets/ov-tolex-lo-CH8DHx4q.webp                                      32.31 kB
+../../out/renderer/assets/lobster-latin-400-normal-VmWungf4.woff2                        33.84 kB
+../../out/renderer/assets/ov-tolex-hi-a_LZDi0E.webp                                      39.41 kB
+../../out/renderer/assets/lobster-cyrillic-400-normal-DeMp0mA3.woff2                     39.90 kB
+../../out/renderer/assets/rye-latin-400-normal-CnIDrDaJ.woff2                            41.42 kB
+../../out/renderer/assets/inter-cyrillic-ext-opsz-normal-CfYZpDVp.woff2                  41.52 kB
+../../out/renderer/assets/floor-vKFIsD2R.webp                                            42.34 kB
+../../out/renderer/assets/pedalboard-TbX40KYz.webp                                       43.49 kB
+../../out/renderer/assets/ort-wasm-simd-threaded.asyncify-CGX8rfbW.mjs                   53.06 kB
+../../out/renderer/assets/gear-DfejAtZ4.webp                                             58.18 kB
+../../out/renderer/assets/tone-match-72KZ4zET.webp                                       69.89 kB
+../../out/renderer/assets/inter-latin-opsz-normal-BwkfbSeq.woff2                         72.92 kB
+../../out/renderer/assets/ov-tread-BVr0nmBz.webp                                         74.48 kB
+../../out/renderer/assets/ov-weave-DgUgFv3D.webp                                         79.67 kB
+../../out/renderer/assets/search-DpR4zmOl.webp                                           91.43 kB
+../../out/renderer/assets/capture-worker-f_ZIt3A1.js                                     97.38 kB
+../../out/renderer/assets/worker-cpu-37pnwcFM.js                                        114.80 kB
+../../out/renderer/assets/worker-CAhML5gZ.js                                            126.57 kB
+../../out/renderer/assets/inter-latin-ext-opsz-normal-DpK-iCPk.woff2                    133.34 kB
+../../out/renderer/assets/worker-CaKzyUYD.js                                            178.03 kB
+../../out/renderer/assets/nam-engine-BWu2gu79.wasm                                      415.27 kB
+../../out/renderer/assets/di-guitar-T5sQVB3Q.flac                                     1,743.96 kB
+../../out/renderer/assets/ort-wasm-simd-threaded-DcHrbrbl.wasm                       14,239.90 kB
+../../out/renderer/assets/ort-wasm-simd-threaded.asyncify-D5D0fo7z.wasm              26,781.91 kB
+../../out/renderer/assets/index-7IrX0t7Q.css                                            196.01 kB
+../../out/renderer/assets/index-DHRVVExp.js                                           3,420.92 kB
+✓ built in 6.54s

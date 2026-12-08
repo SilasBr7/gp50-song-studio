@@ -1,0 +1,17 @@
+{
+  "title": "Two Faced",
+  "artist": "Linkin Park",
+  "variant": "rhythm",
+  "model": "google/gemini-2.5-flash-lite",
+  "usage": {
+    "inputTokens": 3559,
+    "outputTokens": 930,
+    "costUsd": 0.0007279,
+    "reservedUsd": 0.0032907599999999998
+  },
+  "exportBytes": 552,
+  "roundtrip": true,
+  "secondRequestCached": true,
+  "totalRequests": 2,
+  "reservedUsd": 0.00759671
+}

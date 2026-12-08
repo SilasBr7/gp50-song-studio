@@ -1,0 +1,34 @@
+import React,{useEffect,useRef,useState} from 'react';
+import {BulkTransfer,planSlots,slotLabel,type Batch,type BulkDiagnostic} from './core/bulk-transfer.ts';
+import {reorder} from './core/collections.ts';
+import type {SavedPreset} from './core/library.ts';
+import type {Store} from './core/storage.ts';
+import type {ControlSession} from './transports/session.ts';
+import {errorDetails,errorMessage} from './core/errors.ts';
+import {Modal} from './StudioUI.tsx';
+export function BulkTransferDialog({presets,name,store,session,busy,onRun,onClose,onJournal,onConnect,onDiagnostic}:{presets:SavedPreset[];name:string;store:Store;session?:ControlSession;busy:boolean;onRun:(fn:()=>Promise<void>)=>void;onClose:()=>void;onJournal:()=>Promise<void>;onConnect:()=>void;onDiagnostic:(details:{batch?:Batch;failure?:BulkDiagnostic;uiError?:ReturnType<typeof errorDetails>})=>Promise<void>}){
+ const [items,setItems]=useState(presets),[excluded,setExcluded]=useState<string[]>([]),[start,setStart]=useState(0),[batch,setBatch]=useState<Batch>(),[error,setError]=useState(''),[checking,setChecking]=useState(false),[step,setStep]=useState('');
+ const approvedSession=useRef<ControlSession|undefined>(undefined),pause=useRef(false),uiError=useRef<ReturnType<typeof errorDetails>|undefined>(undefined),service=useRef(new BulkTransfer(store));
+ useEffect(()=>{let alive=true;void store.get<Batch>('active-batch').then(b=>{if(b&&b.phase!=='complete'&&alive){setBatch(b);approvedSession.current=undefined;}});return()=>{alive=false;pause.current=true;};},[store]);
+ const chosen=items.filter(p=>!excluded.includes(p.id));let range:number[]=[];let rangeError='';try{range=planSlots(start,chosen.length);}catch(e){rangeError=(e as Error).message;}
+ function run(fn:()=>Promise<void>){onRun(async()=>{setError('');setStep('');uiError.current=undefined;setChecking(true);try{await fn();}catch(e){uiError.current=errorDetails(e);setError(errorMessage(e));}finally{setChecking(false);try{await onJournal();}catch(e){uiError.current=errorDetails(e);setError('Journal laden: '+errorMessage(e));}}});}
+ const canRun=batch?.phase==='ready'&&approvedSession.current===session&&session?.usable;
+ const done=batch?.entries.filter(e=>e.status==='complete').length??0;
+ const close=()=>{if(busy||checking)return;onClose();};
+ return <Modal title={batch?'Übertrage '+batch.name:'Übertragung vorbereiten'} onClose={close}>
+  {!session&&<button className="secondary" disabled={busy||checking} onClick={onConnect}>GP-50 verbinden</button>}
+  <p className="device-summary">{session?'GP-50 verbunden':'Zuerst GP-50 verbinden'} · Slots 00–99</p>
+  {error&&<p className="message error" role="alert">{error}</p>}
+  <button className="text-button" disabled={checking} onClick={()=>void onDiagnostic({batch,failure:service.current.diagnostic,uiError:uiError.current}).catch(e=>setError(errorMessage(e)))}>Bulk-Diagnose herunterladen</button>
+  {!batch?<><label>Startslot<select aria-label="Startslot" value={start} onChange={e=>setStart(Number(e.target.value))} disabled={checking}>{Array.from({length:100},(_,i)=><option value={i} key={i}>{slotLabel(i)}</option>)}</select></label><p>{range.length?`${chosen.length} Presets → Slots ${slotLabel(range[0])}–${slotLabel(range[range.length-1])}`:rangeError}</p><ol className="batch-list">{items.map((p,i)=><li key={p.id}><label className="checkbox"><input type="checkbox" disabled={checking} checked={!excluded.includes(p.id)} onChange={()=>setExcluded(ids=>ids.includes(p.id)?ids.filter(id=>id!==p.id):[...ids,p.id])}/><span><strong>{p.title}</strong><small>{p.artist} · {p.draft.shortName}</small></span></label><div className="reorder-buttons"><button disabled={checking||i===0} aria-label={p.draft.shortName+' nach oben'} onClick={()=>setItems(reorder(items,i,i-1))}>↑</button><button disabled={checking||i===items.length-1} aria-label={p.draft.shortName+' nach unten'} onClick={()=>setItems(reorder(items,i,i+1))}>↓</button></div></li>)}</ol><button className="primary" disabled={busy||checking||!session||!!rangeError} onClick={()=>run(async()=>{const b=await service.current.prepare(session!,chosen,start,name,setStep);approvedSession.current=session;setBatch(b);})}>{checking?step||'Zielinhalte werden gelesen …':'Ziele am GP-50 prüfen'}</button><p className="muted">Liest alle aktuellen Slotinhalte. Noch kein Schreibvorgang.</p></>:<>
+   <div className="batch-progress" role="status"><strong>{done} von {batch.entries.length} Presets übertragen</strong><progress max={batch.entries.length} value={done}/><p role={batch.phase==='stopped'?'alert':undefined}>{checking?step||'Slotzustände werden geprüft …':batch.message}</p></div>
+   <ol className="batch-list">{batch.entries.map((e,i)=><li key={i} className={'batch-entry '+e.status}><span className="slot-number">{slotLabel(e.slot)}</span><div><strong>{e.preset.title}</strong><small>{e.preset.draft.shortName}</small><small>Ersetzt: {e.beforeName||'(ohne Namen)'}{e.slot<55?' · ursprünglich Factory':''}</small></div><span className="batch-status">{{waiting:'Wartet',writing:'Überträgt …',complete:'✓ Geprüft',unknown:'Zustand unbekannt'}[e.status]}</span></li>)}</ol>
+   {batch.phase==='ready'&&<p className="overwrite-note">Diese aktuellen Inhalte werden ersetzt{batch.entries.some(e=>e.slot<55)?', einschließlich ursprünglich vorinstallierter Slots':''}. Vor jedem Schreiben wird das Original erneut verglichen und vollständig gesichert. Die App geöffnet und das Display eingeschaltet lassen.</p>}
+   {batch.phase!=='complete'&&<div className="button-stack">{canRun?<button className="primary" disabled={busy||checking} onClick={()=>run(async()=>{pause.current=false;const work=async()=>{const b=await service.current.run(session!,batch,(b,p)=>{setBatch(b);setStep(p?.message??'');},()=>pause.current);setBatch(b);approvedSession.current=undefined;};if(navigator.locks)await navigator.locks.request('gp50-device-write',{ifAvailable:true},async lock=>{if(!lock)throw Error('GP-50 wird in einem anderen Tab verwendet.');await work();});else await work();})}>Gesamtplan bestätigen & {done?'fortsetzen':'übertragen'}</button>:<button className="primary" disabled={busy||checking||!session} onClick={()=>run(async()=>{const b=await service.current.recover(session!,batch);setBatch(b);approvedSession.current=session;})}>Zustände prüfen & Fortsetzen vorbereiten</button>}
+    {(busy||checking)&&<button onClick={()=>{pause.current=true;}}>Nach diesem Preset pausieren</button>}
+    <button disabled={busy||checking} onClick={()=>run(async()=>{await service.current.finish(batch);setBatch(undefined);approvedSession.current=undefined;})}>Plan beenden / neu planen</button></div>}
+   {batch.phase==='complete'&&<button className="primary" disabled={checking} onClick={close}>Fertig</button>}
+  </>}
+  <p className="muted">ACKs und vollständiges Readback werden geprüft. Klang und Speicherung nach Geräte-Neustart benötigen einen Test am echten Pedal.</p>
+ </Modal>;
+}

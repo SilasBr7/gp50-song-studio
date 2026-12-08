@@ -1,0 +1,4392 @@
+{
+  "source": "https://github.com/drewmerc302/valeton-gp50/blob/47b2b583bc9b2ba8936fe247ae29af790c6dc6a3/app/static/data/fxid_ring.json",
+  "sourceBlob": "79f6bb3433340c98b1c3f2cac414a51ff8787119",
+  "extraction": "patch/build_ring.py: Valeton Suite module50_data.json; factual interoperability fields only; no descriptions, DSP, captures or Suite binary",
+  "evidenceLevel": "published-suite-map; software roundtrip only; NOT hardware verified",
+  "models": [
+    {
+      "fxid": 0,
+      "block": "PRE",
+      "name": "COMP",
+      "origin": "Ross Compressor",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Sustain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 1,
+      "block": "PRE",
+      "name": "COMP4",
+      "origin": "Keeley Compressor",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Sustain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Attack",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 60
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Clip",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 10
+        }
+      ]
+    },
+    {
+      "fxid": 11,
+      "block": "PRE",
+      "name": "B-Boost",
+      "origin": "Xotic BB Preamp",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 20,
+      "block": "PRE",
+      "name": "Micro Boost",
+      "origin": "MXR M133 Micro Amp",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 26,
+      "block": "PRE",
+      "name": "Boost",
+      "origin": "Xotic EP Booster",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "+3dB",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 1
+        },
+        {
+          "slot": 2,
+          "label": "Bright",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 1
+        }
+      ]
+    },
+    {
+      "fxid": 27,
+      "block": "NR",
+      "name": "Gate",
+      "origin": "ISP Decimator",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "THRE",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777217,
+      "block": "PRE",
+      "name": "AC Sim",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Body",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Top",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Volume",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Mode",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "default": 2
+        }
+      ]
+    },
+    {
+      "fxid": 16777231,
+      "block": "PRE",
+      "name": "Toucher",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Sense",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Range",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Q",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Mode",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 16777237,
+      "block": "PRE",
+      "name": "Crier",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Low",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 25
+        },
+        {
+          "slot": 4,
+          "label": "Q",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 70
+        },
+        {
+          "slot": 5,
+          "label": "High",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 60
+        },
+        {
+          "slot": 6,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 16777249,
+      "block": "PRE",
+      "name": "OCTA",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Low",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "High",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Dry",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777251,
+      "block": "PRE",
+      "name": "Pitch",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "High",
+          "min": 0,
+          "max": 24,
+          "step": 1,
+          "default": 12
+        },
+        {
+          "slot": 1,
+          "label": "Low",
+          "min": -24,
+          "max": 0,
+          "step": 1,
+          "default": -12
+        },
+        {
+          "slot": 2,
+          "label": "Dry",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "H-VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "L-VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777257,
+      "block": "PRE",
+      "name": "Detune",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Detune",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": -25
+        },
+        {
+          "slot": 1,
+          "label": "Wet",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Dry",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777269,
+      "block": "EQ",
+      "name": "Guitar EQ 1",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "125Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 1,
+          "label": "400Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 2,
+          "label": "800Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 3,
+          "label": "1.6kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "4kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 5,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777270,
+      "block": "EQ",
+      "name": "Guitar EQ 2",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "100Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 1,
+          "label": "500Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 2,
+          "label": "1kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 3,
+          "label": "3kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "6kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 5,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777273,
+      "block": "EQ",
+      "name": "Bass EQ 1",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "33Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 1,
+          "label": "150Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 2,
+          "label": "600Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 3,
+          "label": "2kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "8kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 5,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777274,
+      "block": "EQ",
+      "name": "Bass EQ 2",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "50Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 1,
+          "label": "120Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 2,
+          "label": "400Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 3,
+          "label": "800Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "4.5kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 5,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 16777276,
+      "block": "EQ",
+      "name": "Mess EQ",
+      "origin": "Mesa/Boogie 5-band EQ",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "80Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 1,
+          "label": "240Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 2,
+          "label": "750Hz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 3,
+          "label": "2.2kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "6.6kHz",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 50331648,
+      "block": "DST",
+      "name": "Green OD",
+      "origin": "Ibanez TS808",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 40
+        },
+        {
+          "slot": 1,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 70
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331650,
+      "block": "DST",
+      "name": "Yellow OD",
+      "origin": "Boss OD-1",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 40
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331654,
+      "block": "DST",
+      "name": "Super OD",
+      "origin": "Boss SD-1",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331682,
+      "block": "DST",
+      "name": "Sora Fuzz",
+      "origin": "Sola Sound Tone Bender Mk II",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Fuzz",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331684,
+      "block": "DST",
+      "name": "Red Haze",
+      "origin": "Dallas-Arbiter Fuzz Face (Germanium)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Fuzz",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331689,
+      "block": "DST",
+      "name": "Plustortion",
+      "origin": "MXR M104 Distortion+",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331690,
+      "block": "DST",
+      "name": "SM Dist",
+      "origin": "Boss DS-1",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331691,
+      "block": "DST",
+      "name": "Darktale",
+      "origin": "ProCo The Rat (LM308 Ver. )",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Filter",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331696,
+      "block": "DST",
+      "name": "La Charger",
+      "origin": "MI Audio Crunch Box",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 50331712,
+      "block": "DST",
+      "name": "Bass OD",
+      "origin": "Boss ODB-3",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Blend",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 67108864,
+      "block": "MOD",
+      "name": "A-Chorus",
+      "origin": "Arion SCH-1",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108872,
+      "block": "MOD",
+      "name": "B-Chorus",
+      "origin": "Boss CE-2B",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108881,
+      "block": "MOD",
+      "name": "Jet",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "P.Delay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108883,
+      "block": "MOD",
+      "name": "N-Jet",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "P.Delay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108885,
+      "block": "MOD",
+      "name": "V-Roto",
+      "origin": "Boss VB-2",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108887,
+      "block": "MOD",
+      "name": "Vibrato",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108889,
+      "block": "MOD",
+      "name": "O-Phase",
+      "origin": "MXR Phase 90",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 1,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108895,
+      "block": "MOD",
+      "name": "M-Vibe",
+      "origin": "Voodoo Lab Micro Vibe",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108897,
+      "block": "MOD",
+      "name": "O-Trem",
+      "origin": "Demeter TRM-1 Tremulator",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108902,
+      "block": "MOD",
+      "name": "Sine Trem",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 67108904,
+      "block": "MOD",
+      "name": "Bias Trem",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Rate",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "default": 0.5
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Bias",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 83886088,
+      "block": "PRE",
+      "name": "C-Wah",
+      "origin": "Dunlop Cry Baby",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Range",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Q",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Volume",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Position",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440513,
+      "block": "AMP",
+      "name": "Tweedy",
+      "origin": "Fender Tweed Deluxe 5E3",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440515,
+      "block": "AMP",
+      "name": "Bellman 59N",
+      "origin": "Fender 5F6-A Tweed bassman Norm input",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440516,
+      "block": "AMP",
+      "name": "Dark Twin",
+      "origin": "Fender '65 Blackface Twin Reverb",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 35
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 40
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 60
+        },
+        {
+          "slot": 5,
+          "label": "Bright",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 1
+        }
+      ]
+    },
+    {
+      "fxid": 117440529,
+      "block": "AMP",
+      "name": "Foxy 30N",
+      "origin": "VOX AC30 (Normal)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "Tone Cut",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bright",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 117440532,
+      "block": "AMP",
+      "name": "J-120 CL",
+      "origin": "Roland JC120",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Bright",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 117440533,
+      "block": "AMP",
+      "name": "Match CL",
+      "origin": "Matchless Chieftain",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 25
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 65
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 45
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 65
+        }
+      ]
+    },
+    {
+      "fxid": 117440537,
+      "block": "AMP",
+      "name": "L-Star CL",
+      "origin": "Mesa/Boogie Lone Star CH1",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 25
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 65
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 45
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 65
+        }
+      ]
+    },
+    {
+      "fxid": 117440548,
+      "block": "AMP",
+      "name": "Bellman 59B",
+      "origin": "Fender 5F6-A Tweed bassman Bright input",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 35
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440551,
+      "block": "AMP",
+      "name": "Foxy 30TB",
+      "origin": "VOX AC30 (Top Boost)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "Tone Cut",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Char",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 117440552,
+      "block": "AMP",
+      "name": "SUPDual OD",
+      "origin": "Supro Dual-Tone 1624T (1+2)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain 1",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "Tone 1",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Gain 2",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Tone 2",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440554,
+      "block": "AMP",
+      "name": "UK 45",
+      "origin": "Marshall JTM45 Norm (Normal)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 25
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 65
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 45
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 65
+        }
+      ]
+    },
+    {
+      "fxid": 117440559,
+      "block": "AMP",
+      "name": "UK 50JP",
+      "origin": "Marshall JMP50 Jump",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain 1",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 40
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 6,
+          "label": "Gain 2",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440565,
+      "block": "AMP",
+      "name": "UK 800",
+      "origin": "Marshall JCM800",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440583,
+      "block": "AMP",
+      "name": "Solo100 OD",
+      "origin": "Soldano SLO100 (Crunch)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440585,
+      "block": "AMP",
+      "name": "Z38 OD",
+      "origin": "Dr. Z Maz 38 (hi input)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Tone Cut",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440587,
+      "block": "AMP",
+      "name": "Bad-KT OD",
+      "origin": "Badcat Hot Cat (Overdrive)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Edge",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440595,
+      "block": "AMP",
+      "name": "Juice R100",
+      "origin": "Orange Rockerverb 100 (Dirty)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440601,
+      "block": "AMP",
+      "name": "Solo100 LD",
+      "origin": "Soldano SLO100 OD ch (Overdrive)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440602,
+      "block": "AMP",
+      "name": "EV 51",
+      "origin": "Peavey 5150 (Lead)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 6,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440605,
+      "block": "AMP",
+      "name": "Flagman+",
+      "origin": "Friedman BE100 (HBE ch)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440607,
+      "block": "AMP",
+      "name": "Eagle 120",
+      "origin": "ENGL Savage 120 CH4",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440611,
+      "block": "AMP",
+      "name": "Power LD",
+      "origin": "ENGL Powerball CH4",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440613,
+      "block": "AMP",
+      "name": "Dizz VH",
+      "origin": "Diezel VH4 CH3 (blue panel)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440616,
+      "block": "AMP",
+      "name": "Mess DualV",
+      "origin": "Mesa/Boogie Dual Rectifier (CH3, vintage)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440617,
+      "block": "AMP",
+      "name": "Mess DualM",
+      "origin": "Mesa/Boogie Dual Rectifier (CH3, modern)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440618,
+      "block": "AMP",
+      "name": "Dizz VH+",
+      "origin": "Diezel VH4 CH4 (blue panel)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440621,
+      "block": "AMP",
+      "name": "Bog RedV",
+      "origin": "Bogner XTC red CH (vintage)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "PRES",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440627,
+      "block": "AMP",
+      "name": "Classic Bass",
+      "origin": "Ampeg SVT",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "MidFreq",
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "default": 1
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440629,
+      "block": "AMP",
+      "name": "Foxy Bass",
+      "origin": "VOX AC100",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 117440631,
+      "block": "AMP",
+      "name": "Mess Bass",
+      "origin": "Mesa/Boogie Bass 400+",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 134217850,
+      "block": "AMP",
+      "name": "AC Pre1",
+      "origin": "AER Colourizer (EQ f1)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Volume",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Balance",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "EQ Freq",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "EQ Q",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "EQ Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 134217851,
+      "block": "AMP",
+      "name": "AC Pre2",
+      "origin": "AER Colourizer (EQ f2)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Volume",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Balance",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "EQ Freq",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "EQ Q",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "EQ Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772161,
+      "block": "CAB",
+      "name": "TWD CP 1x8",
+      "origin": "Fender Champ 1x8",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772164,
+      "block": "CAB",
+      "name": "Dark VIT 1x12",
+      "origin": "Fender Vibrolux 1x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772168,
+      "block": "CAB",
+      "name": "Foxy 1x12",
+      "origin": "Vox AC15 1x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772169,
+      "block": "CAB",
+      "name": "L-Star 1x12",
+      "origin": "Mesa/Boogie Lone Star 1x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772175,
+      "block": "CAB",
+      "name": "Foxy 2x12",
+      "origin": "Vox AC30 2x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772177,
+      "block": "CAB",
+      "name": "J-120 2x12",
+      "origin": "Roland JC Jazz Chorus 2x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772178,
+      "block": "CAB",
+      "name": "Dark Twin 2x12",
+      "origin": "Fender '65 Twin Reverb 2x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772179,
+      "block": "CAB",
+      "name": "UK GRN 2x12",
+      "origin": "Marshall 2550 2x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772182,
+      "block": "CAB",
+      "name": "Bellman 2x12",
+      "origin": "Fender Bassman Piggyback 2x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772185,
+      "block": "CAB",
+      "name": "SUP Star 2x12",
+      "origin": "Mesa/Boogie Lone Star 2x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772187,
+      "block": "CAB",
+      "name": "Dark CS 2x12",
+      "origin": "Custom modified Fender 2x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772192,
+      "block": "CAB",
+      "name": "EV 4x12",
+      "origin": "Peavey 6505 4x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772194,
+      "block": "CAB",
+      "name": "UK GRN 4x12",
+      "origin": "Marshall 4x12 (Celestion Greenback)",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772196,
+      "block": "CAB",
+      "name": "Mess 4x12",
+      "origin": "Mesa/Boogie Rectifier 4x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772197,
+      "block": "CAB",
+      "name": "Bog 4x12",
+      "origin": "Bogner 4x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772198,
+      "block": "CAB",
+      "name": "Eagle 4x12",
+      "origin": "ENGL 4x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772200,
+      "block": "CAB",
+      "name": "Solo 4x12",
+      "origin": "Soldano 4x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772201,
+      "block": "CAB",
+      "name": "Juice 4x12",
+      "origin": "Orange PPC412 4x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772206,
+      "block": "CAB",
+      "name": "Dizz 4x12",
+      "origin": "Diezel 4x12",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772216,
+      "block": "CAB",
+      "name": "AMPG 4x10",
+      "origin": "Ampeg SVT-410HE 4x10",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 167772220,
+      "block": "CAB",
+      "name": "AC",
+      "origin": "Acoustic (Dreadnought sim)",
+      "parameters": [
+        {
+          "slot": 1,
+          "label": "Volume",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 184549376,
+      "block": "DLY",
+      "name": "Pure",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 1000,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549377,
+      "block": "DLY",
+      "name": "Analog",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 4000,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "Feedback",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549378,
+      "block": "DLY",
+      "name": "Tape",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 1000,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549380,
+      "block": "DLY",
+      "name": "Ping Pong",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 500,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549381,
+      "block": "DLY",
+      "name": "Slapback",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 300,
+          "step": 1,
+          "default": 150
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549382,
+      "block": "DLY",
+      "name": "Sweep Echo",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 1000,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "S-Depth",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "S-Rate",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "S-Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 6,
+          "label": "D-Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 7,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549385,
+      "block": "DLY",
+      "name": "Ring Echo",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 1000,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "R-Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Freq",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 5,
+          "label": "Tone",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 6,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 7,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549387,
+      "block": "DLY",
+      "name": "Tube",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 1000,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549389,
+      "block": "DLY",
+      "name": "Sweet Echo",
+      "origin": "Boss DM-2",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 1000,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 184549395,
+      "block": "DLY",
+      "name": "Rev Echo",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "slot": 1,
+          "label": "Time",
+          "min": 20,
+          "max": 780,
+          "step": 1,
+          "default": 500
+        },
+        {
+          "slot": 2,
+          "label": "F.Back",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 3,
+          "label": "Sync",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 4,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326592,
+      "block": "RVB",
+      "name": "Room",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 2,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326593,
+      "block": "RVB",
+      "name": "Hall",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 2,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326594,
+      "block": "RVB",
+      "name": "Church",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 2,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326596,
+      "block": "RVB",
+      "name": "Spring",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326598,
+      "block": "RVB",
+      "name": "N-Star",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326599,
+      "block": "RVB",
+      "name": "Deepsea",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 1,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326603,
+      "block": "RVB",
+      "name": "Air",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 2,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Damp",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 6,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326607,
+      "block": "RVB",
+      "name": "Plate",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 2,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Damp",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 6,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326608,
+      "block": "RVB",
+      "name": "Plate L",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 2,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 6,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    },
+    {
+      "fxid": 201326613,
+      "block": "RVB",
+      "name": "Sweet Space",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Mix",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "slot": 2,
+          "label": "Decay",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Damp",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "slot": 5,
+          "label": "Mod",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 6,
+          "label": "Trail",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    }
+  ]
+}

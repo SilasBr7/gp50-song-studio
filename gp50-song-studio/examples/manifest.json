@@ -1,0 +1,80 @@
+[
+  {
+    "song": "numb",
+    "variant": "clean",
+    "filename": "numb-clean.prst",
+    "bytes": 552,
+    "sha256": "43b93c73d7a724bb39ffc162c209066b8e1b87ed3aa982d4af736d818561eccd",
+    "compiler": "1.0.0",
+    "catalog": "fixture-profile-1",
+    "dependencies": [],
+    "fileValidated": true,
+    "hardware": "Hardwaretest ausstehend",
+    "sound": "Ungehörte Annäherung"
+  },
+  {
+    "song": "numb",
+    "variant": "rhythm",
+    "filename": "numb-rhythm.prst",
+    "bytes": 552,
+    "sha256": "fb0d5881b6cb8fec73c89bdb742d689b232a7b492a4cfbbbf0a8c03ef1c4946d",
+    "compiler": "1.0.0",
+    "catalog": "fixture-profile-1",
+    "dependencies": [],
+    "fileValidated": true,
+    "hardware": "Hardwaretest ausstehend",
+    "sound": "Ungehörte Annäherung"
+  },
+  {
+    "song": "numb",
+    "variant": "lead",
+    "filename": "numb-lead.prst",
+    "bytes": 552,
+    "sha256": "b57996c13f0c4ae26d3600a86fd62f6a09c20eb1b9d76544cdec2b1870d4ebbf",
+    "compiler": "1.0.0",
+    "catalog": "fixture-profile-1",
+    "dependencies": [],
+    "fileValidated": true,
+    "hardware": "Hardwaretest ausstehend",
+    "sound": "Ungehörte Annäherung"
+  },
+  {
+    "song": "mayonaise",
+    "variant": "clean",
+    "filename": "mayonaise-clean.prst",
+    "bytes": 552,
+    "sha256": "eb8ff8db3757994ed2923c3e76a123b87aa1d0eccb9c9e5814315c23a5a3ad71",
+    "compiler": "1.0.0",
+    "catalog": "fixture-profile-1",
+    "dependencies": [],
+    "fileValidated": true,
+    "hardware": "Hardwaretest ausstehend",
+    "sound": "Ungehörte Annäherung"
+  },
+  {
+    "song": "mayonaise",
+    "variant": "rhythm",
+    "filename": "mayonaise-rhythm.prst",
+    "bytes": 552,
+    "sha256": "0bc29c870380b1ef70f93111d2e1b7d540777f412bd34570f2030bd2501ae024",
+    "compiler": "1.0.0",
+    "catalog": "fixture-profile-1",
+    "dependencies": [],
+    "fileValidated": true,
+    "hardware": "Hardwaretest ausstehend",
+    "sound": "Ungehörte Annäherung"
+  },
+  {
+    "song": "mayonaise",
+    "variant": "lead",
+    "filename": "mayonaise-lead.prst",
+    "bytes": 552,
+    "sha256": "77649ac4d101fa1d4074228bffd20080fcfb4f87d460877d403896f1874b6619",
+    "compiler": "1.0.0",
+    "catalog": "fixture-profile-1",
+    "dependencies": [],
+    "fileValidated": true,
+    "hardware": "Hardwaretest ausstehend",
+    "sound": "Ungehörte Annäherung"
+  }
+]

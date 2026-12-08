@@ -1,0 +1,51 @@
+title = "GP-50 Song Studio"
+
+[extend]
+useDefault = true
+
+# Scope each exception to the reported rule, file and complete model-key expression.
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Verified GP-50 catalog keys in preset-engine-v3-acceptance.json"
+condition = "AND"
+regexTarget = "match"
+paths = ["(?:^|/)gp50\\-song\\-studio/evidence/preset\\-engine\\-v3\\-acceptance\\.json$"]
+regexes = [
+  "^key\":\"amp\\-foxy\\-30tb\"$",
+  "^key\":\"cab\\-uk\\-grn\\-4x12\"$",
+  "^modelKey\":\"amp\\-foxy\\-30tb\"$",
+  "^modelKey\":\"cab\\-uk\\-grn\\-4x12\"$",
+]
+
+[[rules.allowlists]]
+description = "Verified GP-50 catalog keys in preset-engine-v3-legacy-matrix.json"
+condition = "AND"
+regexTarget = "match"
+paths = ["(?:^|/)gp50\\-song\\-studio/evidence/preset\\-engine\\-v3\\-legacy\\-matrix\\.json$"]
+regexes = [
+  "^key\":\\ \"amp\\-foxy\\-30tb\"$",
+  "^key\":\\ \"cab\\-uk\\-grn\\-4x12\"$",
+]
+
+[[rules.allowlists]]
+description = "Verified GP-50 catalog keys in v3-saved-preset.json"
+condition = "AND"
+regexTarget = "match"
+paths = ["(?:^|/)gp50\\-song\\-studio/tests/fixtures/v3\\-saved\\-preset\\.json$"]
+regexes = [
+  "^key\":\\ \"amp\\-foxy\\-30tb\"$",
+  "^key\":\\ \"amp\\-juice\\-r100\"$",
+  "^key\":\\ \"cab\\-juice\\-4x12\"$",
+  "^key\":\\ \"cab\\-uk\\-grn\\-4x12\"$",
+]
+
+[[rules.allowlists]]
+description = "Verified GP-50 catalog keys in tone-engine-v3.test.ts"
+condition = "AND"
+regexTarget = "match"
+paths = ["(?:^|/)gp50\\-song\\-studio/tests/tone\\-engine\\-v3\\.test\\.ts$"]
+regexes = [
+  "^\\.modelKey,'cab\\-uk\\-grn\\-4x12'$",
+]

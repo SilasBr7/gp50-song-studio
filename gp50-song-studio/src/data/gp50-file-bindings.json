@@ -1,0 +1,4167 @@
+{
+  "source": "https://github.com/drewmerc302/valeton-gp50/blob/47b2b583bc9b2ba8936fe247ae29af790c6dc6a3/app/static/data/fxid_ring.json",
+  "sourceBlob": "79f6bb3433340c98b1c3f2cac414a51ff8787119",
+  "evidenceLevel": "published slot addresses only; installed files and content identity NOT verified",
+  "models": [
+    {
+      "fxid": 168820736,
+      "block": "CAB",
+      "name": "User IR 1",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820737,
+      "block": "CAB",
+      "name": "User IR 2",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820738,
+      "block": "CAB",
+      "name": "User IR 3",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820739,
+      "block": "CAB",
+      "name": "User IR 4",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820740,
+      "block": "CAB",
+      "name": "User IR 5",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820741,
+      "block": "CAB",
+      "name": "User IR 6",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820742,
+      "block": "CAB",
+      "name": "User IR 7",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820743,
+      "block": "CAB",
+      "name": "User IR 8",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820744,
+      "block": "CAB",
+      "name": "User IR 9",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820745,
+      "block": "CAB",
+      "name": "User IR 10",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820746,
+      "block": "CAB",
+      "name": "User IR 11",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820747,
+      "block": "CAB",
+      "name": "User IR 12",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820748,
+      "block": "CAB",
+      "name": "User IR 13",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820749,
+      "block": "CAB",
+      "name": "User IR 14",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820750,
+      "block": "CAB",
+      "name": "User IR 15",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820751,
+      "block": "CAB",
+      "name": "User IR 16",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820752,
+      "block": "CAB",
+      "name": "User IR 17",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820753,
+      "block": "CAB",
+      "name": "User IR 18",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820754,
+      "block": "CAB",
+      "name": "User IR 19",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 168820755,
+      "block": "CAB",
+      "name": "User IR 20",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658240,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658241,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658242,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658243,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658244,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658245,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658246,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658247,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658248,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658249,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658250,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658251,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658252,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658253,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658254,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658255,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658256,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658257,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658258,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658259,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658260,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658261,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658262,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658263,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658264,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658265,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658266,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658267,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658268,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658269,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658270,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658271,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658272,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658273,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658274,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658275,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658276,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658277,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658278,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658279,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658280,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658281,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658282,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658283,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658284,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658285,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658286,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658287,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658288,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658289,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658290,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658291,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658292,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658293,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658294,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658295,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658296,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658297,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658298,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658299,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658300,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658301,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658302,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658303,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658304,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658305,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658306,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658307,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658308,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658309,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658310,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658311,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658312,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658313,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658314,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658315,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658316,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658317,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658318,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    },
+    {
+      "fxid": 251658319,
+      "block": "NS",
+      "name": "Empty",
+      "origin": "",
+      "parameters": [
+        {
+          "slot": 0,
+          "label": "Gain",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 1,
+          "label": "VOL",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 2,
+          "label": "Bass",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 3,
+          "label": "Middle",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "slot": 4,
+          "label": "Treble",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ]
+    }
+  ]
+}
